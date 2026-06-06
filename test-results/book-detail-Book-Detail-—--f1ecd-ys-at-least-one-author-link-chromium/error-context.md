@@ -1,0 +1,836 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: book-detail.spec.js >> Book Detail — Valid Pages >> book detail page displays at least one author link
+- Location: tests/book-detail.spec.js:37:3
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator:  locator('a[href*="/authors/"]').first()
+Expected: visible
+Received: hidden
+Timeout:  15000ms
+
+Call log:
+  - Expect "toBeVisible" with timeout 15000ms
+  - waiting for locator('a[href*="/authors/"]').first()
+    32 × locator resolved to <a itemprop="author" href="/authors/OL27349A/F._Scott_Fitzgerald">F. Scott Fitzgerald</a>
+       - unexpected value "hidden"
+
+```
+
+```yaml
+- link "Internet Archive logo":
+  - /url: https://archive.org
+  - img "Internet Archive logo"
+- link "Donate":
+  - /url: https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton
+- group:
+  - text: English (en)
+  - img "Change Website Language"
+  - text: ▼
+- banner:
+  - link "Open Library logo":
+    - /url: /
+    - img "Open Library logo"
+  - list:
+    - listitem:
+      - link "My Books":
+        - /url: /account/books
+    - listitem:
+      - group: Browse Menu
+  - combobox "Search by":
+    - option "All" [selected]
+    - option "Title"
+    - option "Author"
+    - option "Text"
+    - option "Subject"
+    - option "Lists"
+    - option "Advanced"
+  - search:
+    - textbox "Search"
+    - button "Search submit"
+    - link "Search by barcode":
+      - /url: /barcodescanner?returnTo=/isbn/$$$
+  - list
+  - list:
+    - listitem:
+      - link "Log In":
+        - /url: /account/login
+    - listitem:
+      - link "Sign Up":
+        - /url: /account/create
+  - group:
+    - img "additional options menu"
+- main:
+  - main:
+    - 'link "Cover of: Liao bu qi de gai ci bi by F. Scott Fitzgerald, F. Scott Fitzgerald"':
+      - /url: //covers.openlibrary.org/b/id/10780935-L.jpg
+      - 'img "Cover of: Liao bu qi de gai ci bi by F. Scott Fitzgerald, F. Scott Fitzgerald"'
+    - link "Preview":
+      - /url: "#bookPreview"
+    - link "Borrow":
+      - /url: /borrow/ia/liaobuqidegaicib0000meif?ref=ol
+    - group
+    - button "Add to List"
+    - link:
+      - /url: javascript:;
+    - button "1"
+    - text: "1"
+    - button "2"
+    - text: "2"
+    - button "3"
+    - text: "3"
+    - button "4"
+    - text: "4"
+    - button "5"
+    - text: "5"
+    - separator
+    - link "Review":
+      - /url: /account/login?redirect=/works/OL468431W/The_Great_Gatsby
+    - link "Notes":
+      - /url: /account/login?redirect=/works/OL468431W/The_Great_Gatsby
+    - link "Share":
+      - /url: javascript:;
+    - paragraph: Check nearby libraries
+    - list:
+      - listitem:
+        - link "WorldCat":
+          - /url: https://worldcat.org/oclc/928130550
+    - paragraph: Buy this book
+    - list:
+      - listitem:
+        - link "Better World Books":
+          - /url: https://www.betterworldbooks.com/product/detail/9787540766214
+      - listitem:
+        - link "Amazon":
+          - /url: https://www.amazon.com/dp/7540766212/?tag=internetarchi-20
+      - listitem:
+        - group: More
+    - text: When you buy books using these links the Internet Archive may earn a
+    - link "small commission":
+      - /url: /help/faq/about#selling
+    - text: .
+    - list:
+      - listitem:
+        - link "Overview":
+          - /url: "#overview"
+      - listitem:
+        - link "View 1179 Editions":
+          - /url: "#editions-list"
+      - listitem:
+        - link "Details":
+          - /url: "#details"
+      - listitem:
+        - link "5 Reviews":
+          - /url: "#reader-observations"
+      - listitem:
+        - link "Lists":
+          - /url: "#lists-section"
+      - listitem:
+        - link "Related Books":
+          - /url: "#related-work-carousel"
+    - text: Last edited by
+    - link "chesser resources":
+      - /url: /people/chesser_resources
+    - text: May 30, 2026 |
+    - link "History":
+      - /url: /works/OL468431W/The_Great_Gatsby?m=history
+    - link "Edit":
+      - /url: /books/OL32120443M/Liao_bu_qi_de_gai_ci_bi/edit?work_key=/works/OL468431W
+    - text: An edition of
+    - link "The Great Gatsby":
+      - /url: /works/OL468431W?edition=liaobuqidegaicib0000meif
+    - text: (1920)
+    - heading "Liao bu qi de gai ci bi" [level=1]
+    - text: Di 1 ban
+    - heading "by F. Scott Fitzgerald" [level=2]:
+      - text: by
+      - link "F. Scott Fitzgerald":
+        - /url: /authors/OL27349A/F._Scott_Fitzgerald
+    - list:
+      - listitem: ★★★ ★ 4.0 (234 ratings) ·
+      - listitem: 2,516 Want to read·
+      - listitem: 191 Currently reading·
+      - listitem: 488 Have read
+    - paragraph: Here is a novel, glamorous, ironical, compassionate – a marvelous fusion into unity of the curious incongruities of the life of the period – which reveals a hero like no other – one who could live at no other time and in no other place. But he will live as a character, we surmise, as long as the memory of any reader lasts.
+    - paragraph: "\"There was something gorgeous about him, some heightened sensitivity to the promises of life.... It was an extraordinary gift for hope, a romantic readiness such as I have never found in any other person and which it is not likely I shall ever find again.\""
+    - paragraph: It is the story of this Jay Gatsby who came so mysteriously to West Egg, of his sumptuous entertainments, and of his love for Daisy Buchanan – a story that ranges from pure lyrical beauty to sheer brutal realism, and is infused with a sense of the strangeness of human circumstance in a heedless universe.
+    - paragraph: It is a magical, living book, blended of irony, romance, and mysticism.
+    - paragraph: "--first edition jacket"
+    - separator
+    - paragraph: "Also contained in:"
+    - list:
+      - listitem:
+        - link "The Fitzgerald Reader":
+          - /url: https://openlibrary.org/works/OL468551W/The_Fitzgerald_Reader
+      - listitem:
+        - link "Three Novels of F. Scott Fitzgerald":
+          - /url: https://openlibrary.org/works/OL468557W
+    - button "Read More"
+    - text: Publish Date 2013 Publisher
+    - link "Li jiang chu ban she":
+      - /url: /publishers/Li_jiang_chu_ban_she
+    - text: Language
+    - link "Chinese":
+      - /url: /languages/chi
+    - text: Pages 140
+    - paragraph:
+      - text: "Previews available in:"
+      - link "English":
+        - /url: /works/OL468431W?edition=greatgatsbyfitzg0000fsco
+      - link "Chinese":
+        - /url: /works/OL468431W?edition=liaobuqidegaicib0000fitz_p7x9
+      - link "Spanish":
+        - /url: /works/OL468431W?edition=elgrangatsby0000fitz_w6o4
+      - link "French":
+        - /url: /works/OL468431W?edition=gatsby0000fitz
+      - link "German":
+        - /url: /works/OL468431W?edition=isbn_9783257236927
+    - text: ▸
+    - heading "Subjects" [level=3]
+    - link "Married people, fiction":
+      - /url: /subjects/married_people_fiction
+    - link "American fiction (fictional works by one author)":
+      - /url: /subjects/american_fiction_(fictional_works_by_one_author)
+    - link "Fiction, psychological":
+      - /url: /subjects/fiction_psychological
+    - link "Long island (n.y.), fiction":
+      - /url: /subjects/long_island_(n.y.)_fiction
+    - link "Fiction":
+      - /url: /subjects/fiction
+    - link "Rich people":
+      - /url: /subjects/rich_people
+    - link "Mistresses":
+      - /url: /subjects/mistresses
+    - link "Married women":
+      - /url: /subjects/married_women
+    - link "Traffic accidents":
+      - /url: /subjects/traffic_accidents
+    - link "First loves":
+      - /url: /subjects/first_loves
+    - link "Revenge":
+      - /url: /subjects/revenge
+    - link "American Manuscripts":
+      - /url: /subjects/american_manuscripts
+    - link "Facsimiles":
+      - /url: /subjects/facsimiles
+    - link "Manuscripts":
+      - /url: /subjects/manuscripts
+    - link "Antiheroes, l fiction":
+      - /url: /subjects/antiheroes_l_fiction
+    - link "Man-woman relationships, fiction":
+      - /url: /subjects/man-woman_relationships_fiction
+    - link "Upper class":
+      - /url: /subjects/upper_class
+    - link "American literature":
+      - /url: /subjects/american_literature
+    - link "Young adult fiction, comics & graphic novels, classic adaptation":
+      - /url: /subjects/young_adult_fiction_comics__graphic_novels_classic_adaptation
+    - link "Young adult fiction, social themes, class differences":
+      - /url: /subjects/young_adult_fiction_social_themes_class_differences
+    - link "Young adult fiction, classics":
+      - /url: /subjects/young_adult_fiction_classics
+    - link "Fiction, historical, New york (n.y.)":
+      - /url: /subjects/fiction_historical__new_york_(n.y.)
+    - link "fiction\"":
+      - /url: /subjects/fiction
+    - link "Comic books, strips":
+      - /url: /subjects/comic_books_strips
+    - link "Love":
+      - /url: /subjects/love
+    - link "YOUNG ADULT FICTION":
+      - /url: /subjects/young_adult_fiction
+    - link "Comics & Graphic Novels":
+      - /url: /subjects/comics__graphic_novels
+    - link "Classic Adaptation":
+      - /url: /subjects/classic_adaptation
+    - link "Social Themes":
+      - /url: /subjects/social_themes
+    - link "Class Differences":
+      - /url: /subjects/class_differences
+    - link "Historical":
+      - /url: /subjects/historical
+    - link "Literary":
+      - /url: /subjects/literary
+    - link "Rich":
+      - /url: /subjects/rich
+    - link "Criticism and interpretation":
+      - /url: /subjects/criticism_and_interpretation
+    - link "Drama":
+      - /url: /subjects/drama
+    - link "Modern fiction":
+      - /url: /subjects/modern_fiction
+    - link "Classics":
+      - /url: /subjects/classics
+    - link "Literature":
+      - /url: /subjects/literature
+    - link "Open Library Staff Picks":
+      - /url: /subjects/open_library_staff_picks
+    - link "Wealth":
+      - /url: /subjects/wealth
+    - link "Readers":
+      - /url: /subjects/readers
+    - link "Economic conditions":
+      - /url: /subjects/economic_conditions
+    - link "American fiction":
+      - /url: /subjects/american_fiction
+    - link "Social life and customs":
+      - /url: /subjects/social_life_and_customs
+    - link "Long Now Manual for Civilization":
+      - /url: /subjects/long_now_manual_for_civilization
+    - link "Fictional Works Publication Type":
+      - /url: /subjects/fictional_works_publication_type
+    - link "Rich people -- Fiction":
+      - /url: /subjects/rich_people_--_fiction
+    - link "Romance fiction":
+      - /url: /subjects/romance_fiction
+    - link "Long Island (N.Y.) -- Fiction":
+      - /url: /subjects/long_island_(n.y.)_--_fiction
+    - link "Psychological fiction":
+      - /url: /subjects/psychological_fiction
+    - link "Love stories":
+      - /url: /subjects/love_stories
+    - link "Novela":
+      - /url: /subjects/novela
+    - link "Relaciones hombre-mujer":
+      - /url: /subjects/relaciones_hombre-mujer
+    - link "Spanish language materials":
+      - /url: /subjects/spanish_language_materials
+    - link "Nouveau riche":
+      - /url: /subjects/nouveau_riche
+    - link "Reading Level-Grade 11":
+      - /url: /subjects/reading_level-grade_11
+    - link "Reading Level-Grade 12":
+      - /url: /subjects/reading_level-grade_12
+    - link "FICTION / General":
+      - /url: /subjects/fiction__general
+    - link "Moral conditions":
+      - /url: /subjects/moral_conditions
+    - link "Manners and customs":
+      - /url: /subjects/manners_and_customs
+    - link "Fitzgerald, f. scott (francis scott), 1896-1940":
+      - /url: /subjects/fitzgerald_f._scott_(francis_scott)_1896-1940
+    - link "Large type books":
+      - /url: /subjects/large_type_books
+    - link "Nineteen twenties":
+      - /url: /subjects/nineteen_twenties
+    - link "English fiction":
+      - /url: /subjects/english_fiction
+    - link "New york (state), fiction":
+      - /url: /subjects/new_york_(state)_fiction
+    - link "Wives":
+      - /url: /subjects/wives
+    - link "Relations entre hommes et femmes":
+      - /url: /subjects/relations_entre_hommes_et_femmes
+    - link "Romans, nouvelles":
+      - /url: /subjects/romans_nouvelles
+    - link "Classes supérieures":
+      - /url: /subjects/classes_supérieures
+    - link "Nouveaux riches":
+      - /url: /subjects/nouveaux_riches
+    - link "Premier amour":
+      - /url: /subjects/premier_amour
+    - link "Riches":
+      - /url: /subjects/riches
+    - link "Maîtresses":
+      - /url: /subjects/maîtresses
+    - link "Vengeance":
+      - /url: /subjects/vengeance
+    - link "Roman américain":
+      - /url: /subjects/roman_américain
+    - link "Textual Criticism":
+      - /url: /subjects/textual_criticism
+    - link "Great Gatsby (Fitzgerald, F. Scott)":
+      - /url: /subjects/great_gatsby_(fitzgerald_f._scott)
+    - link "Romance Norte Americano":
+      - /url: /subjects/romance_norte_americano
+    - link "Fiction, friendship":
+      - /url: /subjects/fiction_friendship
+    - link "Fiction, classics":
+      - /url: /subjects/fiction_classics
+    - link "Adultery":
+      - /url: /subjects/adultery
+    - link "Accidents de la route":
+      - /url: /subjects/accidents_de_la_route
+    - link "Millionaires":
+      - /url: /subjects/millionaires
+    - link "American Dream":
+      - /url: /subjects/american_dream
+    - link "Millionnaires":
+      - /url: /subjects/millionnaires
+    - link "Rêve américain":
+      - /url: /subjects/rêve_américain
+    - link "Années vingt (Vingtième siècle)":
+      - /url: /subjects/années_vingt_(vingtième_siècle)
+    - link "Tránsito":
+      - /url: /subjects/tránsito
+    - link "Accidentes":
+      - /url: /subjects/accidentes
+    - link "Mujeres casadas":
+      - /url: /subjects/mujeres_casadas
+    - link "Primer amor":
+      - /url: /subjects/primer_amor
+    - link "Cuentos de amor":
+      - /url: /subjects/cuentos_de_amor
+    - link "Fiction, city life":
+      - /url: /subjects/fiction_city_life
+    - link "Fiction, romance, historical, american":
+      - /url: /subjects/fiction_romance_historical_american
+    - link "Fiction, romance, historical, 20th century":
+      - /url: /subjects/fiction_romance_historical_20th_century
+    - link "Fiction, historical, world war i":
+      - /url: /subjects/fiction_historical_world_war_i
+    - link "Traffic accidents--Fiction":
+      - /url: /subjects/traffic_accidents--fiction
+    - link "First loves--Fiction":
+      - /url: /subjects/first_loves--fiction
+    - link "Rich people--Fiction":
+      - /url: /subjects/rich_people--fiction
+    - link "Mistresses--Fiction":
+      - /url: /subjects/mistresses--fiction
+    - link "Revenge--Fiction":
+      - /url: /subjects/revenge--fiction
+    - link "Long Island (N.Y.)--Fiction":
+      - /url: /subjects/long_island_(n.y.)--fiction
+    - link "Novel":
+      - /url: /subjects/novel
+    - link "American fiction (collections), 20th century":
+      - /url: /subjects/american_fiction_(collections)_20th_century
+    - link "Fiction, action & adventure":
+      - /url: /subjects/fiction_action__adventure
+    - link "Translations into Chinese":
+      - /url: /subjects/translations_into_chinese
+    - link "American literature, history and criticism, 19th century":
+      - /url: /subjects/american_literature_history_and_criticism_19th_century
+    - link "Chang pian xiao shuo":
+      - /url: /subjects/chang_pian_xiao_shuo
+    - link "New York (State)":
+      - /url: /subjects/new_york_(state)
+    - link "First loves -- Fiction":
+      - /url: /subjects/first_loves_--_fiction
+    - link "Rich people -- New York (State) -- New York -- Fiction":
+      - /url: /subjects/rich_people_--_new_york_(state)_--_new_york_--_fiction
+    - link "New York (State) -- Long Island":
+      - /url: /subjects/new_york_(state)_--_long_island
+    - link "New York (State) -- New York":
+      - /url: /subjects/new_york_(state)_--_new_york
+    - link "Fictional works [publication type]":
+      - /url: /subjects/fictional_works_publication_type
+    - link "Man-woman relationships--new york (state)--long island--fiction":
+      - /url: /subjects/man-woman_relationships--new_york_(state)--long_island--fiction
+    - link "Upper class--new york (state)--long island--fiction":
+      - /url: /subjects/upper_class--new_york_(state)--long_island--fiction
+    - link "Ps3511.i9 g7 1995b":
+      - /url: /subjects/ps3511.i9_g7_1995b
+    - link "813/.52":
+      - /url: /subjects/813.52
+    - link "Fiction, general":
+      - /url: /subjects/fiction_general
+    - link "Fiction, romance, general":
+      - /url: /subjects/fiction_romance_general
+    - link "Man-woman relationships":
+      - /url: /subjects/man-woman_relationships
+    - link "Romance":
+      - /url: /subjects/romance
+    - link "Fiction, historical":
+      - /url: /subjects/fiction_historical
+    - text: ▸
+    - heading "People" [level=3]
+    - link "Nick Carraway":
+      - /url: /subjects/person:nick_carraway
+    - link "Jay Gatsby":
+      - /url: /subjects/person:jay_gatsby
+    - link "Daisy Buchanan":
+      - /url: /subjects/person:daisy_buchanan
+    - link "Tom Buchanan":
+      - /url: /subjects/person:tom_buchanan
+    - link "F. Scott Fitzgerald (1896-1940)":
+      - /url: /subjects/person:f._scott_fitzgerald_(1896-1940)
+    - link "Jay Gatsby (Fictitious character)":
+      - /url: /subjects/person:jay_gatsby_(fictitious_character)
+    - text: ▸
+    - heading "Places" [level=3]
+    - link "Long Island":
+      - /url: /subjects/place:long_island
+    - link "New York":
+      - /url: /subjects/place:new_york
+    - link "United States":
+      - /url: /subjects/place:united_states
+    - link "East Egg":
+      - /url: /subjects/place:east_egg
+    - link "West Egg":
+      - /url: /subjects/place:west_egg
+    - link "Long Island (N.Y.)":
+      - /url: /subjects/place:long_island_(n.y.)
+    - link "New York (State)":
+      - /url: /subjects/place:new_york_(state)
+    - link "America":
+      - /url: /subjects/place:america
+    - link "New York (État)":
+      - /url: /subjects/place:new_york_(état)
+    - link "Mei guo":
+      - /url: /subjects/place:mei_guo
+    - link "Long Island City (New York, N.Y.)":
+      - /url: /subjects/place:long_island_city_(new_york_n.y.)
+    - heading "Times" [level=3]
+    - link "1922":
+      - /url: /subjects/time:1922
+    - link "Modern times":
+      - /url: /subjects/time:modern_times
+    - link "Xian dai":
+      - /url: /subjects/time:xian_dai
+    - link "1922-":
+      - /url: /subjects/time:1922-
+    - paragraph:
+      - text: Showing 12 featured editions.
+      - link "View all 1179 editions?":
+        - /url: "?mode=all"
+    - text: Show
+    - combobox "Show entries":
+      - option "3" [selected]
+      - option "10"
+      - option "25"
+      - option "50"
+      - option "100"
+      - option "All"
+    - text: "entries Search:"
+    - searchbox "Search:"
+    - table:
+      - rowgroup:
+        - 'row "Edition: activate to sort column ascending Availability&nbsp;↑: activate to sort column descending"':
+          - 'columnheader "Edition: activate to sort column ascending"':
+            - link "Edition":
+              - /url: javascript:;
+          - 'columnheader "Availability&nbsp;↑: activate to sort column descending"':
+            - link "Availability ↑":
+              - /url: javascript:;
+      - rowgroup:
+        - 'row "Cover of: Liao bu qi de gai ci bi Liao bu qi de gai ci bi 2013, Li jiang chu ban she in Chinese - Di 1 ban Borrow"':
+          - 'cell "Cover of: Liao bu qi de gai ci bi Liao bu qi de gai ci bi 2013, Li jiang chu ban she in Chinese - Di 1 ban"':
+            - 'link "Cover of: Liao bu qi de gai ci bi"':
+              - /url: /books/OL32120443M/Liao_bu_qi_de_gai_ci_bi
+              - 'img "Cover of: Liao bu qi de gai ci bi"'
+            - link "Liao bu qi de gai ci bi":
+              - /url: /books/OL32120443M/Liao_bu_qi_de_gai_ci_bi
+            - text: 2013, Li jiang chu ban she in Chinese - Di 1 ban
+          - cell "Borrow":
+            - list:
+              - listitem:
+                - link "Borrow":
+                  - /url: /borrow/ia/liaobuqidegaicib0000meif?ref=ol
+                - group
+        - 'row "Cover of: The Great Gatsby The Great Gatsby 2017-02-01, CreateSpace Independent Publishing Platform in English Borrow"':
+          - 'cell "Cover of: The Great Gatsby The Great Gatsby 2017-02-01, CreateSpace Independent Publishing Platform in English"':
+            - 'link "Cover of: The Great Gatsby"':
+              - /url: /books/OL42977337M/The_Great_Gatsby
+              - 'img "Cover of: The Great Gatsby"'
+            - link "The Great Gatsby":
+              - /url: /books/OL42977337M/The_Great_Gatsby
+            - text: 2017-02-01, CreateSpace Independent Publishing Platform in English
+          - cell "Borrow":
+            - list:
+              - listitem:
+                - link "Borrow":
+                  - /url: /borrow/ia/greatgatsbyfitzg0000fsco?ref=ol
+                - group
+        - 'row "Cover of: Liao bu qi de Gaicibi Liao bu qi de Gaicibi: The great Gatsby 2013 in Chinese - Di 1 ban Borrow"':
+          - 'cell "Cover of: Liao bu qi de Gaicibi Liao bu qi de Gaicibi: The great Gatsby 2013 in Chinese - Di 1 ban"':
+            - 'link "Cover of: Liao bu qi de Gaicibi"':
+              - /url: /books/OL27889763M/Liao_bu_qi_de_Gaicibi
+              - 'img "Cover of: Liao bu qi de Gaicibi"'
+            - 'link "Liao bu qi de Gaicibi: The great Gatsby"':
+              - /url: /books/OL27889763M/Liao_bu_qi_de_Gaicibi
+            - text: 2013 in Chinese - Di 1 ban
+          - cell "Borrow":
+            - list:
+              - listitem:
+                - link "Borrow":
+                  - /url: /borrow/ia/liaobuqidegaicib0000fitz_p7x9?ref=ol
+                - group
+    - status: Showing 1 to 3 of 12 entries
+    - link "First" [disabled]
+    - link "Previous" [disabled]
+    - link "1"
+    - link "2"
+    - link "3"
+    - link "4"
+    - link "Next"
+    - link "Last"
+    - paragraph:
+      - link "Add another edition?":
+        - /url: /books/add?work=/works/OL468431W
+    - heading "Book Details" [level=2]
+    - separator
+    - heading "Edition Notes" [level=3]
+    - paragraph: "Feng mian ying wen ti ming : The great Gatsby."
+    - term: Published in
+    - definition: Gui lin
+    - term: Series
+    - definition: Wai guo wen xue ming zhu ming yi cong shu. di si ji
+    - term: Other Titles
+    - definition: Great Gatsby
+    - term: Translation Of
+    - definition: The Great Batsby
+    - term: Translated From
+    - definition:
+      - link "English":
+        - /url: /languages/eng
+    - heading "The Physical Object" [level=3]
+    - term: Pagination
+    - definition: 140 p.
+    - term: Number of pages
+    - definition: "140"
+    - heading "Edition Identifiers" [level=3]
+    - term: Open Library
+    - definition: OL32120443M
+    - term: Internet Archive
+    - definition:
+      - link "liaobuqidegaicib0000meif":
+        - /url: https://archive.org/details/liaobuqidegaicib0000meif
+    - term: ISBN 10
+    - definition: "7540766212"
+    - term: ISBN 13
+    - definition: "9787540766214"
+    - term: OCLC/WorldCat
+    - definition:
+      - link "928130550":
+        - /url: https://www.worldcat.org/oclc/928130550?tab=details
+    - heading "Work Identifiers" [level=3]
+    - term: Work ID
+    - definition: OL468431W
+    - heading "Source records" [level=3]
+    - list:
+      - listitem:
+        - link "Internet Archive":
+          - /url: //archive.org/details/liaobuqidegaicib0000meif
+        - link "item record":
+          - /url: /show-records/ia:liaobuqidegaicib0000meif
+      - listitem:
+        - link "Promise Item":
+          - /url: https://archive.org/details/bwb_daily_pallets_2020-07-30
+    - heading "Excerpts" [level=4]
+    - text: In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind ever since. added by
+    - link "Lisa":
+      - /url: /people/seabelis
+    - text: .
+    - paragraph: first sentence
+    - heading "Links outside Open Library" [level=4]
+    - list:
+      - listitem:
+        - 'link "VIAF ID: 186355688 (Work)"':
+          - /url: http://viaf.org/viaf/186355688
+      - listitem:
+        - link "Wikipedia":
+          - /url: http://en.wikipedia.org/wiki/The_Great_Gatsby
+      - listitem:
+        - 'link "The Great Gatsby: Book Summary | CliffsNotes"':
+          - /url: https://www.cliffsnotes.com/literature/g/the-great-gatsby/book-summary
+      - listitem:
+        - 'link "SparkNotes: The Great Gatsby"':
+          - /url: http://www.sparknotes.com/lit/gatsby/
+      - listitem:
+        - link "The Great Gatsby by F Scott Fitzgerald - review | The Guardian":
+          - /url: https://www.theguardian.com/childrens-books-site/2013/sep/12/review-great-gatsby-f-scott-fitzgerald
+      - listitem:
+        - link "F. Scott Fitzgerald on Writing 'The Great Gatsby' | Big Think":
+          - /url: http://bigthink.com/purpose-inc/f-scott-fitzgerald-on-writing-the-great-gatsby
+      - listitem:
+        - link "The Great Gatsby-Ebookzy":
+          - /url: https://ebookzy.com/the-great-gatsby/
+      - listitem:
+        - link "Amazon.com":
+          - /url: https://www.amazon.com/Great-Gatsby-100-MustReads-Book-ebook/dp/B0GHQRXJWJ
+      - listitem:
+        - link "Kobo.com":
+          - /url: https://www.kobo.com/us/en/ebook/the-great-gatsby-492?sId=ebfdaef6-ce49-42be-a125-049bdf111377&ssId=s-qU8Z_2uuXeixhaWFllF
+      - listitem:
+        - link "The Great Gatsby pdf":
+          - /url: https://chesserresources.com/doc/the-great-gatsby-pdf/
+      - listitem:
+        - 'link "The Great Gatsby: A Graphic Novel"':
+          - /url: https://chesserresources.com/doc/the-great-gatsby-a-graphic-novel/
+      - listitem:
+        - link "The Great Gatsby Chapter 1":
+          - /url: https://chesserresources.com/doc/the-great-gatsby-chapter-1/
+    - heading "Community Reviews (5)" [level=2]
+    - text: Pace 1 Medium paced 100% Enjoyability 1 Neutral 100% Breadth 1 Comprehensive 100% Genres 1 Review 33% Classic 33% Fiction 33% Impressions 1 Overhyped 100% Length 2 Medium 100% Content Warnings 1 Insensitivity 100% Style 1 Olde 100% Purpose 1 Inspiration 100%
+    - link "+ Log in to add your community review":
+      - /url: /account/login?redirect=/works/OL468431W#reader-observations
+    - heading "Lists" [level=2]
+    - figure "Loading Lists":
+      - img "Loading indicator"
+      - text: Loading Lists
+    - text: "Download catalog record:"
+    - link "RDF":
+      - /url: /works/OL468431W.rdf
+    - text: /
+    - link "JSON":
+      - /url: /works/OL468431W.json
+- contentinfo:
+  - heading "Open Library" [level=2]
+  - list:
+    - listitem:
+      - link "Vision":
+        - /url: /about/vision
+    - listitem:
+      - link "Volunteer":
+        - /url: /volunteer
+    - listitem:
+      - link "Partner With Us":
+        - /url: /partner-with-us
+    - listitem:
+      - link "Careers":
+        - /url: https://archive.org/about/jobs.php
+    - listitem:
+      - link "Blog":
+        - /url: https://blog.openlibrary.org/
+    - listitem:
+      - link "Terms of Service":
+        - /url: https://archive.org/about/terms.php
+    - listitem:
+      - link "Donate":
+        - /url: https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton
+  - heading "Discover" [level=2]
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+    - listitem:
+      - link "Books":
+        - /url: /search
+    - listitem:
+      - link "Authors":
+        - /url: /search/authors
+    - listitem:
+      - link "Subjects":
+        - /url: /subjects
+    - listitem:
+      - link "Collections":
+        - /url: /collections
+    - listitem:
+      - link "Advanced Search":
+        - /url: /advancedsearch
+    - listitem:
+      - link "Return to Top":
+        - /url: "#top"
+  - heading "Develop" [level=2]
+  - list:
+    - listitem:
+      - link "Developer Center":
+        - /url: /developers
+    - listitem:
+      - link "API Documentation":
+        - /url: /developers/api
+    - listitem:
+      - link "Bulk Data Dumps":
+        - /url: /developers/dumps
+    - listitem:
+      - link "Writing Bots":
+        - /url: https://docs.openlibrary.org/developers/backend/writing-bots.html
+  - heading "Help" [level=2]
+  - list:
+    - listitem:
+      - link "Help Center":
+        - /url: /help
+    - listitem:
+      - link "Contact Us":
+        - /url: mailto:openlibrary@archive.org?subject=Support Case
+    - listitem:
+      - link "Suggesting Edits":
+        - /url: /help/faq/editing
+    - listitem:
+      - link "Add a Book":
+        - /url: /books/add
+    - listitem:
+      - link "Release Notes":
+        - /url: https://github.com/internetarchive/openlibrary/releases
+  - complementary:
+    - link "Open Library on Bluesky":
+      - /url: https://bsky.app/profile/openlibrary.org
+      - img "Open Library on Bluesky"
+    - link "Open Library on Twitter":
+      - /url: https://twitter.com/OpenLibrary
+      - img "Open Library on Twitter"
+    - link "Open Library on GitHub":
+      - /url: https://github.com/internetarchive/openlibrary
+      - img "Open Library on GitHub"
+  - heading "Change Website Language" [level=2]
+  - list:
+    - listitem:
+      - link "العربية (ar)":
+        - /url: "#"
+    - listitem:
+      - link "Čeština (cs)":
+        - /url: "#"
+    - listitem:
+      - link "Deutsch (de)":
+        - /url: "#"
+    - listitem:
+      - link "English (en)":
+        - /url: "#"
+    - listitem:
+      - link "Español (es)":
+        - /url: "#"
+    - listitem:
+      - link "Français (fr)":
+        - /url: "#"
+    - listitem:
+      - link "हिंदी (hi)":
+        - /url: "#"
+    - listitem:
+      - link "Hrvatski (hr)":
+        - /url: "#"
+    - listitem:
+      - link "Italiano (it)":
+        - /url: "#"
+    - listitem:
+      - link "Português (pt)":
+        - /url: "#"
+    - listitem:
+      - link "Română (ro)":
+        - /url: "#"
+    - listitem:
+      - link "Sardu (sc)":
+        - /url: "#"
+    - listitem:
+      - link "తెలుగు (te)":
+        - /url: "#"
+    - listitem:
+      - link "Українська (uk)":
+        - /url: "#"
+    - listitem:
+      - link "中文 (zh)":
+        - /url: "#"
+    - listitem:
+      - link "Filipino (tl)":
+        - /url: "#"
+  - separator
+  - img "Open Library logo"
+  - text: Open Library is an initiative of the
+  - link "Internet Archive":
+    - /url: //archive.org/
+  - text: ", a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form. Other"
+  - link "projects":
+    - /url: //archive.org/projects/
+  - text: include the
+  - link "Wayback Machine":
+    - /url: //archive.org/web/
+  - text: ","
+  - link "archive.org":
+    - /url: //archive.org/
+  - text: and
+  - link "archive-it.org":
+    - /url: //archive-it.org
+  - text: version
+  - link "dde46f6":
+    - /url: https://github.com/internetarchive/openlibrary/commit/dde46f6
+```

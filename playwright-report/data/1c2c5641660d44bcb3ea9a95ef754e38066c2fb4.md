@@ -1,0 +1,1758 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: author-subject.spec.js >> Author Pages >> author page <title> contains the author name
+- Location: tests/author-subject.spec.js:48:3
+
+# Error details
+
+```
+Error: expect(received).toContain(expected) // indexOf
+
+Expected substring: "austen"
+Received string:    "j. k. rowling | open library"
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - link "Internet Archive logo" [ref=e5] [cursor=pointer]:
+      - /url: https://archive.org
+      - img "Internet Archive logo" [ref=e6]
+    - link "Donate" [ref=e7] [cursor=pointer]:
+      - /url: https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton
+      - text: Donate ♥
+    - group [ref=e9] [cursor=pointer]:
+      - generic "English (en) Change Website Language ▼" [ref=e10]:
+        - text: English (en)
+        - img "Change Website Language" [ref=e11]
+        - text: ▼
+  - banner [ref=e12]:
+    - generic [ref=e13]:
+      - link "Open Library logo" [ref=e14] [cursor=pointer]:
+        - /url: /
+        - img "Open Library logo" [ref=e16]
+      - link:
+        - /url: /authors/OL23919A/J._K._Rowling?show_page_status=1
+        - text: Page Status
+    - list [ref=e17]:
+      - listitem [ref=e18]:
+        - link "My Books" [ref=e20] [cursor=pointer]:
+          - /url: /account/books
+      - listitem [ref=e21]:
+        - group [ref=e23]:
+          - generic "Browse Menu" [ref=e24] [cursor=pointer]:
+            - text: Browse
+            - generic [ref=e25]: Menu
+            - img [ref=e26]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e31]:
+          - generic [ref=e32]: All
+          - combobox "Search by" [ref=e33] [cursor=pointer]:
+            - option "All" [selected]
+            - option "Title"
+            - option "Author"
+            - option "Text"
+            - option "Subject"
+            - option "Lists"
+            - option "Advanced"
+        - search [ref=e34]:
+          - textbox "Search" [ref=e35]
+          - button "Search submit" [ref=e36] [cursor=pointer]
+          - link "Search by barcode" [ref=e38] [cursor=pointer]:
+            - /url: /barcodescanner?returnTo=/isbn/$$$
+      - generic:
+        - list
+    - list [ref=e39]:
+      - listitem [ref=e40]:
+        - link "Log In" [ref=e41] [cursor=pointer]:
+          - /url: /account/login
+      - listitem [ref=e42]:
+        - link "Sign Up" [ref=e43] [cursor=pointer]:
+          - /url: /account/create
+    - group [ref=e45]:
+      - generic "additional options menu" [ref=e46] [cursor=pointer]:
+        - img "additional options menu" [ref=e47]
+  - main [ref=e48]:
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - generic [ref=e52]:
+            - text: Last edited by
+            - link "AgentSapphire" [ref=e53] [cursor=pointer]:
+              - /url: /people/agent-lisa
+          - generic [ref=e54]:
+            - text: January 12, 2026 |
+            - link "History" [ref=e55] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?m=history
+        - link "Edit" [ref=e57] [cursor=pointer]:
+          - /url: /authors/OL23919A/J._K._Rowling/edit
+      - heading "J. K. Rowling" [level=1] [ref=e58]
+    - generic [ref=e59]:
+      - generic [ref=e60]:
+        - paragraph [ref=e62]: Joanne "Jo" Murray, OBE (née Rowling), better known under the pen name J. K. Rowling, is a British author best known as the creator of the Harry Potter fantasy series, the idea for which was conceived whilst on a train trip from Manchester to London in 1990. The Potter books have gained worldwide attention, won multiple awards, sold more than 400 million copies, and been the basis for a popular series of films.
+        - generic [ref=e64]:
+          - heading "411 works Add another?" [level=2] [ref=e65]:
+            - text: 411 works
+            - link "Add another?" [ref=e67] [cursor=pointer]:
+              - /url: /books/add?author=/authors/OL23919A
+          - generic [ref=e69]:
+            - textbox "Search" [ref=e70]:
+              - /placeholder: Search J. K. Rowling books
+            - button "Search" [ref=e72] [cursor=pointer]
+          - generic [ref=e74]:
+            - group [ref=e76]:
+              - generic "Sorting by Most Editions ▾" [ref=e77] [cursor=pointer]:
+                - img "Sorting by" [ref=e78]
+                - text: Most Editions ▾
+              - text: ✓ ✓ ✓ ✓ ✓ ✓ ✓
+            - generic "View as:" [ref=e79] [cursor=pointer]:
+              - link "Details" [ref=e80]:
+                - /url: /authors/OL23919A/J._K._Rowling
+              - link "Grid" [ref=e81]:
+                - /url: /authors/OL23919A/J._K._Rowling?layout=grid
+            - generic [ref=e82]:
+              - text: — Show
+              - link "only ebooks" [ref=e83] [cursor=pointer]:
+                - /url: /authors/OL23919A/J._K._Rowling?mode=ebooks
+              - text: "?"
+          - navigation "Pagination" [ref=e86]:
+            - link "Page 1, current page" [ref=e87]:
+              - /url: /authors/OL23919A/J._K._Rowling
+              - text: "1"
+            - link "Go to page 2" [ref=e88] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?page=2
+              - text: "2"
+            - link "Go to page 3" [ref=e89] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?page=3
+              - text: "3"
+            - link "Go to page 4" [ref=e90] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?page=4
+              - text: "4"
+            - generic [ref=e91]: •••
+            - link "Go to page 21" [ref=e92] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?page=21
+              - text: "21"
+            - link "Go to next page" [ref=e93] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?page=2
+              - img [ref=e94]
+          - list [ref=e97]:
+            - listitem [ref=e98]:
+              - generic [ref=e99]:
+                - generic [ref=e100]:
+                  - 'link "Cover of: Harry Potter and the Philosopher''s Stone" [ref=e101] [cursor=pointer]':
+                    - /url: /works/OL82563W/Harry_Potter_and_the_Philosopher's_Stone?edition=key%3A/books/OL59004869M
+                    - 'img "Cover of: Harry Potter and the Philosopher''s Stone" [ref=e102]'
+                  - link "Preview" [ref=e104] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e105]:
+                  - generic [ref=e106]:
+                    - generic [ref=e107]:
+                      - link "Harry Potter" [ref=e108] [cursor=pointer]:
+                        - /url: /series/OL326110L/Harry_Potter
+                      - text: ": Book 1"
+                    - heading "Harry Potter and the Philosopher's Stone" [level=3] [ref=e109]:
+                      - link "Harry Potter and the Philosopher's Stone" [ref=e110] [cursor=pointer]:
+                        - /url: /works/OL82563W/Harry_Potter_and_the_Philosopher's_Stone?edition=key%3A/books/OL59004869M
+                  - generic [ref=e111]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e112] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e113]:
+                    - generic [ref=e114]:
+                      - link "Cover of edition harrypotterylapi0000rowl_q5r6" [ref=e115] [cursor=pointer]:
+                        - /url: /works/OL82563W/Harry_Potter_and_the_Philosopher's_Stone?edition=ia:harrypotterylapi0000rowl_q5r6
+                        - img "Cover of edition harrypotterylapi0000rowl_q5r6" [ref=e116]
+                      - link "Cover of edition harrypottervefel0000rowl" [ref=e117] [cursor=pointer]:
+                        - /url: /works/OL82563W/Harry_Potter_and_the_Philosopher's_Stone?edition=ia:harrypottervefel0000rowl
+                        - img "Cover of edition harrypottervefel0000rowl" [ref=e118]
+                      - link "Cover of edition isbn_9788204086600" [ref=e119] [cursor=pointer]:
+                        - /url: /works/OL82563W/Harry_Potter_and_the_Philosopher's_Stone?edition=ia:isbn_9788204086600
+                        - img "Cover of edition isbn_9788204086600" [ref=e120]
+                      - link "Cover of edition rbanms.24646.harrypotterphilo000jkro_e4c6" [ref=e121] [cursor=pointer]:
+                        - /url: /works/OL82563W/Harry_Potter_and_the_Philosopher's_Stone?edition=ia:rbanms.24646.harrypotterphilo000jkro_e4c6
+                        - img "Cover of edition rbanms.24646.harrypotterphilo000jkro_e4c6" [ref=e122]
+                      - link "Cover of edition bwb_W9-DHS-647" [ref=e123] [cursor=pointer]:
+                        - /url: /works/OL82563W/Harry_Potter_and_the_Philosopher's_Stone?edition=ia:bwb_W9-DHS-647
+                        - img "Cover of edition bwb_W9-DHS-647" [ref=e124]
+                    - generic [ref=e125]:
+                      - text: First published in 1997
+                      - generic [ref=e126]:
+                        - link "398 editions" [ref=e127] [cursor=pointer]:
+                          - /url: /works/OL82563W/Harry_Potter_and_the_Philosopher's_Stone?edition=key%3A/books/OL59004869M&mode=all#editions-list
+                        - text: ","
+                      - link "80 ebooks" [ref=e129] [cursor=pointer]:
+                        - /url: /works/OL82563W/Harry_Potter_and_the_Philosopher's_Stone?edition=key%3A/books/OL59004869M&mode=all#editions-list
+                - generic [ref=e130]:
+                  - link "Preview Only" [ref=e133] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e136] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e139]
+                    - link [ref=e140]:
+                      - /url: javascript:;
+            - listitem [ref=e142]:
+              - generic [ref=e143]:
+                - generic [ref=e144]:
+                  - 'link "Cover of: Harry Potter and the Chamber of Secrets" [ref=e145] [cursor=pointer]':
+                    - /url: /works/OL82537W/Harry_Potter_and_the_Chamber_of_Secrets?edition=key%3A/books/OL59041259M
+                    - 'img "Cover of: Harry Potter and the Chamber of Secrets"'
+                  - link "Preview" [ref=e147] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e148]:
+                  - generic [ref=e149]:
+                    - generic [ref=e150]:
+                      - link "Harry Potter" [ref=e151] [cursor=pointer]:
+                        - /url: /series/OL326110L/Harry_Potter
+                      - text: ": Book 2"
+                    - heading "Harry Potter and the Chamber of Secrets" [level=3] [ref=e152]:
+                      - link "Harry Potter and the Chamber of Secrets" [ref=e153] [cursor=pointer]:
+                        - /url: /works/OL82537W/Harry_Potter_and_the_Chamber_of_Secrets?edition=key%3A/books/OL59041259M
+                  - generic [ref=e154]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e155] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e156]:
+                    - generic [ref=e157]:
+                      - link "Cover of edition harptirvaufrahia0000rowl" [ref=e158] [cursor=pointer]:
+                        - /url: /works/OL82537W/Harry_Potter_and_the_Chamber_of_Secrets?edition=ia:harptirvaufrahia0000rowl
+                        - img "Cover of edition harptirvaufrahia0000rowl" [ref=e159]
+                      - link "Cover of edition harrypotterochhe0000unse" [ref=e160] [cursor=pointer]:
+                        - /url: /works/OL82537W/Harry_Potter_and_the_Chamber_of_Secrets?edition=ia:harrypotterochhe0000unse
+                        - img "Cover of edition harrypotterochhe0000unse" [ref=e161]
+                      - link "Cover of edition harrypotterilaca0000rowl" [ref=e162] [cursor=pointer]:
+                        - /url: /works/OL82537W/Harry_Potter_and_the_Chamber_of_Secrets?edition=ia:harrypotterilaca0000rowl
+                        - img "Cover of edition harrypotterilaca0000rowl" [ref=e163]
+                      - link "Cover of edition harrypotterchamb0000na" [ref=e164] [cursor=pointer]:
+                        - /url: /works/OL82537W/Harry_Potter_and_the_Chamber_of_Secrets?edition=ia:harrypotterchamb0000na
+                        - img "Cover of edition harrypotterchamb0000na" [ref=e165]
+                      - link "Cover of edition harrypotteroghem0000jkro" [ref=e166] [cursor=pointer]:
+                        - /url: /works/OL82537W/Harry_Potter_and_the_Chamber_of_Secrets?edition=ia:harrypotteroghem0000jkro
+                        - img "Cover of edition harrypotteroghem0000jkro" [ref=e167]
+                    - generic [ref=e168]:
+                      - text: First published in 1998
+                      - generic [ref=e169]:
+                        - link "305 editions" [ref=e170] [cursor=pointer]:
+                          - /url: /works/OL82537W/Harry_Potter_and_the_Chamber_of_Secrets?edition=key%3A/books/OL59041259M&mode=all#editions-list
+                        - text: ","
+                      - link "65 ebooks" [ref=e172] [cursor=pointer]:
+                        - /url: /works/OL82537W/Harry_Potter_and_the_Chamber_of_Secrets?edition=key%3A/books/OL59041259M&mode=all#editions-list
+                - generic [ref=e173]:
+                  - link "Preview Only" [ref=e176] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e179] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e182]
+                    - link [ref=e183]:
+                      - /url: javascript:;
+            - listitem [ref=e185]:
+              - generic [ref=e186]:
+                - generic [ref=e187]:
+                  - 'link "Cover of: Harry Potter and the Prisoner of Azkaban" [ref=e188] [cursor=pointer]':
+                    - /url: /works/OL82536W/Harry_Potter_and_the_Prisoner_of_Azkaban?edition=key%3A/books/OL59004673M
+                    - 'img "Cover of: Harry Potter and the Prisoner of Azkaban"'
+                  - link "Preview" [ref=e190] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e191]:
+                  - generic [ref=e192]:
+                    - generic [ref=e193]:
+                      - link "Harry Potter" [ref=e194] [cursor=pointer]:
+                        - /url: /series/OL326110L/Harry_Potter
+                      - text: ": Book 3"
+                    - heading "Harry Potter and the Prisoner of Azkaban" [level=3] [ref=e195]:
+                      - link "Harry Potter and the Prisoner of Azkaban" [ref=e196] [cursor=pointer]:
+                        - /url: /works/OL82536W/Harry_Potter_and_the_Prisoner_of_Azkaban?edition=key%3A/books/OL59004673M
+                  - generic [ref=e197]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e198] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e199]:
+                    - generic [ref=e200]:
+                      - link "Cover of edition bdrc-W8LS66814" [ref=e201] [cursor=pointer]:
+                        - /url: /works/OL82536W/Harry_Potter_and_the_Prisoner_of_Azkaban?edition=ia:bdrc-W8LS66814
+                        - img "Cover of edition bdrc-W8LS66814" [ref=e202]
+                      - link "Cover of edition rbanms.24648.harrypotterpriso000jkro_w7j2" [ref=e203] [cursor=pointer]:
+                        - /url: /works/OL82536W/Harry_Potter_and_the_Prisoner_of_Azkaban?edition=ia:rbanms.24648.harrypotterpriso000jkro_w7j2
+                        - img "Cover of edition rbanms.24648.harrypotterpriso000jkro_w7j2" [ref=e204]
+                      - link "Cover of edition isbn_9789994030149" [ref=e205] [cursor=pointer]:
+                        - /url: /works/OL82536W/Harry_Potter_and_the_Prisoner_of_Azkaban?edition=ia:isbn_9789994030149
+                        - img "Cover of edition isbn_9789994030149" [ref=e206]
+                      - link "Cover of edition harrypotter03har0000joan" [ref=e207] [cursor=pointer]:
+                        - /url: /works/OL82536W/Harry_Potter_and_the_Prisoner_of_Azkaban?edition=ia:harrypotter03har0000joan
+                        - img "Cover of edition harrypotter03har0000joan" [ref=e208]
+                      - link "Cover of edition harrypotterielpr0000unse" [ref=e209] [cursor=pointer]:
+                        - /url: /works/OL82536W/Harry_Potter_and_the_Prisoner_of_Azkaban?edition=ia:harrypotterielpr0000unse
+                        - img "Cover of edition harrypotterielpr0000unse" [ref=e210]
+                    - generic [ref=e211]:
+                      - text: First published in 1999
+                      - generic [ref=e212]:
+                        - link "279 editions" [ref=e213] [cursor=pointer]:
+                          - /url: /works/OL82536W/Harry_Potter_and_the_Prisoner_of_Azkaban?edition=key%3A/books/OL59004673M&mode=all#editions-list
+                        - text: ","
+                      - link "69 ebooks" [ref=e215] [cursor=pointer]:
+                        - /url: /works/OL82536W/Harry_Potter_and_the_Prisoner_of_Azkaban?edition=key%3A/books/OL59004673M&mode=all#editions-list
+                - generic [ref=e216]:
+                  - link "Preview Only" [ref=e219] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e222] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e225]
+                    - link [ref=e226]:
+                      - /url: javascript:;
+            - listitem [ref=e228]:
+              - generic [ref=e229]:
+                - generic [ref=e230]:
+                  - 'link "Cover of: Harry Potter and the Order of the Phoenix" [ref=e231] [cursor=pointer]':
+                    - /url: /works/OL82548W/Harry_Potter_and_the_Order_of_the_Phoenix?edition=key%3A/books/OL23247162M
+                    - 'img "Cover of: Harry Potter and the Order of the Phoenix"'
+                  - link "Preview" [ref=e233] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e234]:
+                  - generic [ref=e235]:
+                    - generic [ref=e236]:
+                      - link "Harry Potter" [ref=e237] [cursor=pointer]:
+                        - /url: /series/OL326110L/Harry_Potter
+                      - text: ": Book 5"
+                    - heading "Harry Potter and the Order of the Phoenix" [level=3] [ref=e238]:
+                      - link "Harry Potter and the Order of the Phoenix" [ref=e239] [cursor=pointer]:
+                        - /url: /works/OL82548W/Harry_Potter_and_the_Order_of_the_Phoenix?edition=key%3A/books/OL23247162M
+                  - generic [ref=e240]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e241] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e242]:
+                    - generic [ref=e243]:
+                      - link "Cover of edition harrypotteraniph0000unse" [ref=e244] [cursor=pointer]:
+                        - /url: /works/OL82548W/Harry_Potter_and_the_Order_of_the_Phoenix?edition=ia:harrypotteraniph0000unse
+                        - img "Cover of edition harrypotteraniph0000unse" [ref=e245]
+                      - link "Cover of edition harrypotterochfe0000na" [ref=e246] [cursor=pointer]:
+                        - /url: /works/OL82548W/Harry_Potter_and_the_Order_of_the_Phoenix?edition=ia:harrypotterochfe0000na
+                        - img "Cover of edition harrypotterochfe0000na" [ref=e247]
+                      - link "Cover of edition harrypotteriordi0000jkro" [ref=e248] [cursor=pointer]:
+                        - /url: /works/OL82548W/Harry_Potter_and_the_Order_of_the_Phoenix?edition=ia:harrypotteriordi0000jkro
+                        - img "Cover of edition harrypotteriordi0000jkro" [ref=e249]
+                      - link "Cover of edition harrypotterorder0000rowl_o5k6" [ref=e250] [cursor=pointer]:
+                        - /url: /works/OL82548W/Harry_Potter_and_the_Order_of_the_Phoenix?edition=ia:harrypotterorder0000rowl_o5k6
+                        - img "Cover of edition harrypotterorder0000rowl_o5k6" [ref=e251]
+                      - link "Cover of edition harrypotterorder0000rowl_f8o5" [ref=e252] [cursor=pointer]:
+                        - /url: /works/OL82548W/Harry_Potter_and_the_Order_of_the_Phoenix?edition=ia:harrypotterorder0000rowl_f8o5
+                        - img "Cover of edition harrypotterorder0000rowl_f8o5" [ref=e253]
+                    - generic [ref=e254]:
+                      - text: First published in 2003
+                      - generic [ref=e255]:
+                        - link "247 editions" [ref=e256] [cursor=pointer]:
+                          - /url: /works/OL82548W/Harry_Potter_and_the_Order_of_the_Phoenix?edition=key%3A/books/OL23247162M&mode=all#editions-list
+                        - text: ","
+                      - link "50 ebooks" [ref=e258] [cursor=pointer]:
+                        - /url: /works/OL82548W/Harry_Potter_and_the_Order_of_the_Phoenix?edition=key%3A/books/OL23247162M&mode=all#editions-list
+                - generic [ref=e259]:
+                  - link "Preview Only" [ref=e262] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e265] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e268]
+                    - link [ref=e269]:
+                      - /url: javascript:;
+            - listitem [ref=e271]:
+              - generic [ref=e272]:
+                - generic [ref=e273]:
+                  - 'link "Cover of: Harry Potter and the Goblet of Fire" [ref=e274] [cursor=pointer]':
+                    - /url: /works/OL82560W/Harry_Potter_and_the_Goblet_of_Fire?edition=key%3A/books/OL61057758M
+                    - 'img "Cover of: Harry Potter and the Goblet of Fire"'
+                  - link "Preview" [ref=e276] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e277]:
+                  - generic [ref=e278]:
+                    - generic [ref=e279]:
+                      - link "Harry Potter" [ref=e280] [cursor=pointer]:
+                        - /url: /series/OL326110L/Harry_Potter
+                      - text: ": Book 4"
+                    - heading "Harry Potter and the Goblet of Fire" [level=3] [ref=e281]:
+                      - link "Harry Potter and the Goblet of Fire" [ref=e282] [cursor=pointer]:
+                        - /url: /works/OL82560W/Harry_Potter_and_the_Goblet_of_Fire?edition=key%3A/books/OL61057758M
+                  - generic [ref=e283]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e284] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e285]:
+                    - generic [ref=e286]:
+                      - link "Cover of edition harrypotterogild0000jkro" [ref=e287] [cursor=pointer]:
+                        - /url: /works/OL82560W/Harry_Potter_and_the_Goblet_of_Fire?edition=ia:harrypotterogild0000jkro
+                        - img "Cover of edition harrypotterogild0000jkro" [ref=e288]
+                      - link "Cover of edition harrypotterendie0000jkro" [ref=e289] [cursor=pointer]:
+                        - /url: /works/OL82560W/Harry_Potter_and_the_Goblet_of_Fire?edition=ia:harrypotterendie0000jkro
+                        - img "Cover of edition harrypotterendie0000jkro" [ref=e290]
+                      - link "Cover of edition harrypotterohniv0000rowl" [ref=e291] [cursor=pointer]:
+                        - /url: /works/OL82560W/Harry_Potter_and_the_Goblet_of_Fire?edition=ia:harrypotterohniv0000rowl
+                        - img "Cover of edition harrypotterohniv0000rowl" [ref=e292]
+                      - link "Cover of edition harrypottericzar0000unse" [ref=e293] [cursor=pointer]:
+                        - /url: /works/OL82560W/Harry_Potter_and_the_Goblet_of_Fire?edition=ia:harrypottericzar0000unse
+                        - img "Cover of edition harrypottericzar0000unse" [ref=e294]
+                      - link "Cover of edition harrypottersipoc0000jkro" [ref=e295] [cursor=pointer]:
+                        - /url: /works/OL82560W/Harry_Potter_and_the_Goblet_of_Fire?edition=ia:harrypottersipoc0000jkro
+                        - img "Cover of edition harrypottersipoc0000jkro" [ref=e296]
+                    - generic [ref=e297]:
+                      - text: First published in 2000
+                      - generic [ref=e298]:
+                        - link "242 editions" [ref=e299] [cursor=pointer]:
+                          - /url: /works/OL82560W/Harry_Potter_and_the_Goblet_of_Fire?edition=key%3A/books/OL61057758M&mode=all#editions-list
+                        - text: ","
+                      - link "60 ebooks" [ref=e301] [cursor=pointer]:
+                        - /url: /works/OL82560W/Harry_Potter_and_the_Goblet_of_Fire?edition=key%3A/books/OL61057758M&mode=all#editions-list
+                - generic [ref=e302]:
+                  - link "Preview Only" [ref=e305] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e308] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e311]
+                    - link [ref=e312]:
+                      - /url: javascript:;
+            - listitem [ref=e314]:
+              - generic [ref=e315]:
+                - generic [ref=e316]:
+                  - 'link "Cover of: Harry Potter and the Half-Blood Prince" [ref=e317] [cursor=pointer]':
+                    - /url: /works/OL82565W/Harry_Potter_and_the_Half-Blood_Prince?edition=key%3A/books/OL59004684M
+                    - 'img "Cover of: Harry Potter and the Half-Blood Prince"'
+                  - link "Preview" [ref=e319] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e320]:
+                  - generic [ref=e321]:
+                    - generic [ref=e322]:
+                      - link "Harry Potter" [ref=e323] [cursor=pointer]:
+                        - /url: /series/OL326110L/Harry_Potter
+                      - text: ": Book 6"
+                    - heading "Harry Potter and the Half-Blood Prince" [level=3] [ref=e324]:
+                      - link "Harry Potter and the Half-Blood Prince" [ref=e325] [cursor=pointer]:
+                        - /url: /works/OL82565W/Harry_Potter_and_the_Half-Blood_Prince?edition=key%3A/books/OL59004684M
+                  - generic [ref=e326]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e327] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e328]:
+                    - generic [ref=e329]:
+                      - link "Cover of edition isbn_9789749907719" [ref=e330] [cursor=pointer]:
+                        - /url: /works/OL82565W/Harry_Potter_and_the_Half-Blood_Prince?edition=ia:isbn_9789749907719
+                        - img "Cover of edition isbn_9789749907719" [ref=e331]
+                      - link "Cover of edition rbanms.24650.harrypotterhalfb000jkro_r2k5" [ref=e332] [cursor=pointer]:
+                        - /url: /works/OL82565W/Harry_Potter_and_the_Half-Blood_Prince?edition=ia:rbanms.24650.harrypotterhalfb000jkro_r2k5
+                        - img "Cover of edition rbanms.24650.harrypotterhalfb000jkro_r2k5" [ref=e333]
+                      - link "Cover of edition harrypottervemel0000jkro" [ref=e334] [cursor=pointer]:
+                        - /url: /works/OL82565W/Harry_Potter_and_the_Half-Blood_Prince?edition=ia:harrypottervemel0000jkro
+                        - img "Cover of edition harrypottervemel0000jkro" [ref=e335]
+                      - link "Cover of edition harrypotteryelmi0000rowl" [ref=e336] [cursor=pointer]:
+                        - /url: /works/OL82565W/Harry_Potter_and_the_Half-Blood_Prince?edition=ia:harrypotteryelmi0000rowl
+                        - img "Cover of edition harrypotteryelmi0000rowl" [ref=e337]
+                      - link "Cover of edition isbn_9788532523105" [ref=e338] [cursor=pointer]:
+                        - /url: /works/OL82565W/Harry_Potter_and_the_Half-Blood_Prince?edition=ia:isbn_9788532523105
+                        - img "Cover of edition isbn_9788532523105" [ref=e339]
+                    - generic [ref=e340]:
+                      - text: First published in 2005
+                      - generic [ref=e341]:
+                        - link "177 editions" [ref=e342] [cursor=pointer]:
+                          - /url: /works/OL82565W/Harry_Potter_and_the_Half-Blood_Prince?edition=key%3A/books/OL59004684M&mode=all#editions-list
+                        - text: ","
+                      - link "41 ebooks" [ref=e344] [cursor=pointer]:
+                        - /url: /works/OL82565W/Harry_Potter_and_the_Half-Blood_Prince?edition=key%3A/books/OL59004684M&mode=all#editions-list
+                - generic [ref=e345]:
+                  - link "Preview Only" [ref=e348] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e351] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e354]
+                    - link [ref=e355]:
+                      - /url: javascript:;
+            - listitem [ref=e357]:
+              - generic [ref=e358]:
+                - generic [ref=e359]:
+                  - 'link "Cover of: Harry Potter and the Deathly Hallows" [ref=e360] [cursor=pointer]':
+                    - /url: /works/OL82586W/Harry_Potter_and_the_Deathly_Hallows?edition=key%3A/books/OL61068190M
+                    - 'img "Cover of: Harry Potter and the Deathly Hallows"'
+                  - link "Preview" [ref=e362] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e363]:
+                  - generic [ref=e364]:
+                    - generic [ref=e365]:
+                      - link "Harry Potter" [ref=e366] [cursor=pointer]:
+                        - /url: /series/OL326110L/Harry_Potter
+                      - text: ": Book 7"
+                    - heading "Harry Potter and the Deathly Hallows" [level=3] [ref=e367]:
+                      - link "Harry Potter and the Deathly Hallows" [ref=e368] [cursor=pointer]:
+                        - /url: /works/OL82586W/Harry_Potter_and_the_Deathly_Hallows?edition=key%3A/books/OL61068190M
+                  - generic [ref=e369]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e370] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e371]:
+                    - generic [ref=e372]:
+                      - link "Cover of edition bwb_W8-BSR-221_t9s7" [ref=e373] [cursor=pointer]:
+                        - /url: /works/OL82586W/Harry_Potter_and_the_Deathly_Hallows?edition=ia:bwb_W8-BSR-221_t9s7
+                        - img "Cover of edition bwb_W8-BSR-221_t9s7" [ref=e374]
+                      - link "Cover of edition harrypotter7undd0000joan" [ref=e375] [cursor=pointer]:
+                        - /url: /works/OL82586W/Harry_Potter_and_the_Deathly_Hallows?edition=ia:harrypotter7undd0000joan
+                        - img "Cover of edition harrypotter7undd0000joan" [ref=e376]
+                      - link "Cover of edition harrypottereidon0000jkro" [ref=e377] [cursor=pointer]:
+                        - /url: /works/OL82586W/Harry_Potter_and_the_Deathly_Hallows?edition=ia:harrypottereidon0000jkro
+                        - img "Cover of edition harrypottereidon0000jkro" [ref=e378]
+                      - link "Cover of edition garripotteridary0000jkro" [ref=e379] [cursor=pointer]:
+                        - /url: /works/OL82586W/Harry_Potter_and_the_Deathly_Hallows?edition=ia:garripotteridary0000jkro
+                        - img "Cover of edition garripotteridary0000jkro" [ref=e380]
+                      - link "Cover of edition haliboteyusiwang0000rowl" [ref=e381] [cursor=pointer]:
+                        - /url: /works/OL82586W/Harry_Potter_and_the_Deathly_Hallows?edition=ia:haliboteyusiwang0000rowl
+                        - img "Cover of edition haliboteyusiwang0000rowl" [ref=e382]
+                    - generic [ref=e383]:
+                      - text: First published in 2007
+                      - generic [ref=e384]:
+                        - link "144 editions" [ref=e385] [cursor=pointer]:
+                          - /url: /works/OL82586W/Harry_Potter_and_the_Deathly_Hallows?edition=key%3A/books/OL61068190M&mode=all#editions-list
+                        - text: ","
+                      - link "40 ebooks" [ref=e387] [cursor=pointer]:
+                        - /url: /works/OL82586W/Harry_Potter_and_the_Deathly_Hallows?edition=key%3A/books/OL61068190M&mode=all#editions-list
+                - generic [ref=e388]:
+                  - link "Preview Only" [ref=e391] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e394] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e397]
+                    - link [ref=e398]:
+                      - /url: javascript:;
+            - listitem [ref=e400]:
+              - generic [ref=e401]:
+                - generic [ref=e402]:
+                  - 'link "Cover of: The Tales of Beedle the Bard" [ref=e403] [cursor=pointer]':
+                    - /url: /works/OL13716951W/The_Tales_of_Beedle_the_Bard?edition=key%3A/books/OL37058068M
+                    - 'img "Cover of: The Tales of Beedle the Bard"'
+                  - link "Preview" [ref=e405] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e406]:
+                  - heading "The Tales of Beedle the Bard" [level=3] [ref=e408]:
+                    - link "The Tales of Beedle the Bard" [ref=e409] [cursor=pointer]:
+                      - /url: /works/OL13716951W/The_Tales_of_Beedle_the_Bard?edition=key%3A/books/OL37058068M
+                  - generic [ref=e410]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e411] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e412]:
+                    - generic [ref=e413]:
+                      - link "Cover of edition skazkibardabidli0000rowl" [ref=e414] [cursor=pointer]:
+                        - /url: /works/OL13716951W/The_Tales_of_Beedle_the_Bard?edition=ia:skazkibardabidli0000rowl
+                        - img "Cover of edition skazkibardabidli0000rowl" [ref=e415]
+                      - link "Cover of edition basniebardabeedl0000rowl" [ref=e416] [cursor=pointer]:
+                        - /url: /works/OL13716951W/The_Tales_of_Beedle_the_Bard?edition=ia:basniebardabeedl0000rowl
+                        - img "Cover of edition basniebardabeedl0000rowl" [ref=e417]
+                      - link "Cover of edition loscuentosdebeed0000unse" [ref=e418] [cursor=pointer]:
+                        - /url: /works/OL13716951W/The_Tales_of_Beedle_the_Bard?edition=ia:loscuentosdebeed0000unse
+                        - img "Cover of edition loscuentosdebeed0000unse" [ref=e419]
+                      - link "Cover of edition lescontesdebeedl0000rowl" [ref=e420] [cursor=pointer]:
+                        - /url: /works/OL13716951W/The_Tales_of_Beedle_the_Bard?edition=ia:lescontesdebeedl0000rowl
+                        - img "Cover of edition lescontesdebeedl0000rowl" [ref=e421]
+                      - link "Cover of edition talesofbeedlebar0000rowl_k4b4" [ref=e422] [cursor=pointer]:
+                        - /url: /works/OL13716951W/The_Tales_of_Beedle_the_Bard?edition=ia:talesofbeedlebar0000rowl_k4b4
+                        - img "Cover of edition talesofbeedlebar0000rowl_k4b4" [ref=e423]
+                    - generic [ref=e424]:
+                      - text: First published in 2008
+                      - generic [ref=e425]:
+                        - link "44 editions" [ref=e426] [cursor=pointer]:
+                          - /url: /works/OL13716951W/The_Tales_of_Beedle_the_Bard?edition=key%3A/books/OL37058068M&mode=all#editions-list
+                        - text: ","
+                      - link "10 ebooks" [ref=e428] [cursor=pointer]:
+                        - /url: /works/OL13716951W/The_Tales_of_Beedle_the_Bard?edition=key%3A/books/OL37058068M&mode=all#editions-list
+                - generic [ref=e429]:
+                  - link "Preview Only" [ref=e432] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e435] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e438]
+                    - link [ref=e439]:
+                      - /url: javascript:;
+            - listitem [ref=e441]:
+              - generic [ref=e442]:
+                - generic [ref=e443]:
+                  - 'link "Cover of: Fantastic Beasts and Where to Find Them" [ref=e444] [cursor=pointer]':
+                    - /url: /works/OL13716952W/Fantastic_Beasts_and_Where_to_Find_Them?edition=key%3A/books/OL7511909M
+                    - 'img "Cover of: Fantastic Beasts and Where to Find Them"'
+                  - link "Preview" [ref=e446] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e447]:
+                  - heading "Fantastic Beasts and Where to Find Them" [level=3] [ref=e449]:
+                    - link "Fantastic Beasts and Where to Find Them" [ref=e450] [cursor=pointer]:
+                      - /url: /works/OL13716952W/Fantastic_Beasts_and_Where_to_Find_Them?edition=key%3A/books/OL7511909M
+                  - generic [ref=e451]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e452] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e453]:
+                    - generic [ref=e454]:
+                      - link "Cover of edition fantasticbeastsw00newt" [ref=e455] [cursor=pointer]:
+                        - /url: /works/OL13716952W/Fantastic_Beasts_and_Where_to_Find_Them?edition=ia:fantasticbeastsw00newt
+                        - img "Cover of edition fantasticbeastsw00newt" [ref=e456]
+                      - link "Cover of edition lesanimauxfantas0000rowl" [ref=e457] [cursor=pointer]:
+                        - /url: /works/OL13716952W/Fantastic_Beasts_and_Where_to_Find_Them?edition=ia:lesanimauxfantas0000rowl
+                        - img "Cover of edition lesanimauxfantas0000rowl" [ref=e458]
+                      - link "Cover of edition fantasticbeastsw0000rowl" [ref=e459] [cursor=pointer]:
+                        - /url: /works/OL13716952W/Fantastic_Beasts_and_Where_to_Find_Them?edition=ia:fantasticbeastsw0000rowl
+                        - img "Cover of edition fantasticbeastsw0000rowl" [ref=e460]
+                      - link "Cover of edition fantasticbeastsw00rowl" [ref=e461] [cursor=pointer]:
+                        - /url: /works/OL13716952W/Fantastic_Beasts_and_Where_to_Find_Them?edition=ia:fantasticbeastsw00rowl
+                        - img "Cover of edition fantasticbeastsw00rowl" [ref=e462]
+                      - link "Cover of edition fantasticbeastsw00rowlrich" [ref=e463] [cursor=pointer]:
+                        - /url: /works/OL13716952W/Fantastic_Beasts_and_Where_to_Find_Them?edition=ia:fantasticbeastsw00rowlrich
+                        - img "Cover of edition fantasticbeastsw00rowlrich" [ref=e464]
+                    - generic [ref=e465]:
+                      - text: First published in 2001
+                      - generic [ref=e466]:
+                        - link "39 editions" [ref=e467] [cursor=pointer]:
+                          - /url: /works/OL13716952W/Fantastic_Beasts_and_Where_to_Find_Them?edition=key%3A/books/OL7511909M&mode=all#editions-list
+                        - text: ","
+                      - link "6 ebooks" [ref=e469] [cursor=pointer]:
+                        - /url: /works/OL13716952W/Fantastic_Beasts_and_Where_to_Find_Them?edition=key%3A/books/OL7511909M&mode=all#editions-list
+                - generic [ref=e470]:
+                  - link "Preview Only" [ref=e473] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e476] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e479]
+                    - link [ref=e480]:
+                      - /url: javascript:;
+            - listitem [ref=e482]:
+              - generic [ref=e483]:
+                - generic [ref=e484]:
+                  - 'link "Cover of: Harry Potter and the Cursed Child: Parts One And Two Playscript" [ref=e485] [cursor=pointer]':
+                    - /url: /works/OL17360811W/Harry_Potter_and_the_Cursed_Child?edition=key%3A/books/OL32050621M
+                    - 'img "Cover of: Harry Potter and the Cursed Child: Parts One And Two Playscript"'
+                  - link "Preview" [ref=e487] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e488]:
+                  - 'heading "Harry Potter and the Cursed Child: Parts One And Two Playscript" [level=3] [ref=e490]':
+                    - 'link "Harry Potter and the Cursed Child: Parts One And Two Playscript" [ref=e491] [cursor=pointer]':
+                      - /url: /works/OL17360811W/Harry_Potter_and_the_Cursed_Child?edition=key%3A/books/OL32050621M
+                  - generic [ref=e492]:
+                    - text: by
+                    - link "Jack Thorne" [ref=e493] [cursor=pointer]:
+                      - /url: /authors/OL5231739A/Jack_Thorne
+                    - text: ","
+                    - link "John Tiffany" [ref=e494] [cursor=pointer]:
+                      - /url: /authors/OL7294929A/John_Tiffany
+                    - text: ", and"
+                    - link "J. K. Rowling" [ref=e495] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e496]:
+                    - generic [ref=e497]:
+                      - link "Cover of edition harrypottercurse0000rowl_g5s2" [ref=e498] [cursor=pointer]:
+                        - /url: /works/OL17360811W/Harry_Potter_and_the_Cursed_Child?edition=ia:harrypottercurse0000rowl_g5s2
+                        - img "Cover of edition harrypottercurse0000rowl_g5s2" [ref=e499]
+                      - link "Cover of edition garripotteriprok0000rowl" [ref=e500] [cursor=pointer]:
+                        - /url: /works/OL17360811W/Harry_Potter_and_the_Cursed_Child?edition=ia:garripotteriprok0000rowl
+                        - img "Cover of edition garripotteriprok0000rowl" [ref=e501]
+                      - link "Cover of edition harrypotteryelle0000rowl" [ref=e502] [cursor=pointer]:
+                        - /url: /works/OL17360811W/Harry_Potter_and_the_Cursed_Child?edition=ia:harrypotteryelle0000rowl
+                        - img "Cover of edition harrypotteryelle0000rowl" [ref=e503]
+                      - link "Cover of edition harrypottercurse0000thor_s5v0" [ref=e504] [cursor=pointer]:
+                        - /url: /works/OL17360811W/Harry_Potter_and_the_Cursed_Child?edition=ia:harrypottercurse0000thor_s5v0
+                        - img "Cover of edition harrypottercurse0000thor_s5v0" [ref=e505]
+                    - generic [ref=e506]:
+                      - text: First published in 2001
+                      - generic [ref=e507]:
+                        - link "35 editions" [ref=e508] [cursor=pointer]:
+                          - /url: /works/OL17360811W/Harry_Potter_and_the_Cursed_Child?edition=key%3A/books/OL32050621M&mode=all#editions-list
+                        - text: ","
+                      - link "5 ebooks" [ref=e510] [cursor=pointer]:
+                        - /url: /works/OL17360811W/Harry_Potter_and_the_Cursed_Child?edition=key%3A/books/OL32050621M&mode=all#editions-list
+                - generic [ref=e511]:
+                  - link "Preview Only" [ref=e514] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e517] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e520]
+                    - link [ref=e521]:
+                      - /url: javascript:;
+            - listitem [ref=e523]:
+              - generic [ref=e524]:
+                - generic [ref=e525]:
+                  - 'link "Cover of: The Casual Vacancy" [ref=e526] [cursor=pointer]':
+                    - /url: /works/OL16796166W/The_Casual_Vacancy?edition=key%3A/books/OL34150543M
+                    - 'img "Cover of: The Casual Vacancy"'
+                  - link "Preview" [ref=e528] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e529]:
+                  - heading "The Casual Vacancy" [level=3] [ref=e531]:
+                    - link "The Casual Vacancy" [ref=e532] [cursor=pointer]:
+                      - /url: /works/OL16796166W/The_Casual_Vacancy?edition=key%3A/books/OL34150543M
+                  - generic [ref=e533]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e534] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                    - text: and
+                    - link "Tom Hollander" [ref=e535] [cursor=pointer]:
+                      - /url: /authors/OL3416152A/Tom_Hollander
+                  - generic [ref=e536]:
+                    - generic [ref=e537]:
+                      - link "Cover of edition upraznjenomesto0000rowl" [ref=e538] [cursor=pointer]:
+                        - /url: /works/OL16796166W/The_Casual_Vacancy?edition=ia:upraznjenomesto0000rowl
+                        - img "Cover of edition upraznjenomesto0000rowl" [ref=e539]
+                      - link "Cover of edition henasxaphnikosth0000rowl" [ref=e540] [cursor=pointer]:
+                        - /url: /works/OL16796166W/The_Casual_Vacancy?edition=ia:henasxaphnikosth0000rowl
+                        - img "Cover of edition henasxaphnikosth0000rowl" [ref=e541]
+                      - link "Cover of edition mortesubita0000rowl" [ref=e542] [cursor=pointer]:
+                        - /url: /works/OL16796166W/The_Casual_Vacancy?edition=ia:mortesubita0000rowl
+                        - img "Cover of edition mortesubita0000rowl" [ref=e543]
+                      - link "Cover of edition casualvacancy0000rowl_l3e6" [ref=e544] [cursor=pointer]:
+                        - /url: /works/OL16796166W/The_Casual_Vacancy?edition=ia:casualvacancy0000rowl_l3e6
+                        - img "Cover of edition casualvacancy0000rowl_l3e6" [ref=e545]
+                      - link "Cover of edition einplotzlicherto0000rowl" [ref=e546] [cursor=pointer]:
+                        - /url: /works/OL16796166W/The_Casual_Vacancy?edition=ia:einplotzlicherto0000rowl
+                        - img "Cover of edition einplotzlicherto0000rowl" [ref=e547]
+                    - generic [ref=e548]:
+                      - text: First published in 2012
+                      - generic [ref=e549]:
+                        - link "35 editions" [ref=e550] [cursor=pointer]:
+                          - /url: /works/OL16796166W/The_Casual_Vacancy?edition=key%3A/books/OL34150543M&mode=all#editions-list
+                        - text: ","
+                      - link "19 ebooks" [ref=e552] [cursor=pointer]:
+                        - /url: /works/OL16796166W/The_Casual_Vacancy?edition=key%3A/books/OL34150543M&mode=all#editions-list
+                - generic [ref=e553]:
+                  - link "Preview Only" [ref=e556] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e559] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e562]
+                    - link [ref=e563]:
+                      - /url: javascript:;
+            - listitem [ref=e565]:
+              - generic [ref=e566]:
+                - generic [ref=e567]:
+                  - 'link "Cover of: Quidditch Through The Ages" [ref=e568] [cursor=pointer]':
+                    - /url: /works/OL8119615W/Quidditch_Through_the_Ages?edition=key%3A/books/OL32136350M
+                    - 'img "Cover of: Quidditch Through The Ages"'
+                  - link "Preview" [ref=e570] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e571]:
+                  - heading "Quidditch Through The Ages" [level=3] [ref=e573]:
+                    - link "Quidditch Through The Ages" [ref=e574] [cursor=pointer]:
+                      - /url: /works/OL8119615W/Quidditch_Through_the_Ages?edition=key%3A/books/OL32136350M
+                  - generic [ref=e575]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e576] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e577]:
+                    - generic [ref=e578]:
+                      - link "Cover of edition quidditchthrough00whis" [ref=e579] [cursor=pointer]:
+                        - /url: /works/OL8119615W/Quidditch_Through_the_Ages?edition=ia:quidditchthrough00whis
+                        - img "Cover of edition quidditchthrough00whis" [ref=e580]
+                      - link "Cover of edition quidditchthrough0000rowl_u2i3" [ref=e581] [cursor=pointer]:
+                        - /url: /works/OL8119615W/Quidditch_Through_the_Ages?edition=ia:quidditchthrough0000rowl_u2i3
+                        - img "Cover of edition quidditchthrough0000rowl_u2i3" [ref=e582]
+                      - link "Cover of edition talesofbeedlebar0000rowl" [ref=e583] [cursor=pointer]:
+                        - /url: /works/OL8119615W/Quidditch_Through_the_Ages?edition=ia:talesofbeedlebar0000rowl
+                        - img "Cover of edition talesofbeedlebar0000rowl" [ref=e584]
+                      - link "Cover of edition ilquidditchattra0000rowl" [ref=e585] [cursor=pointer]:
+                        - /url: /works/OL8119615W/Quidditch_Through_the_Ages?edition=ia:ilquidditchattra0000rowl
+                        - img "Cover of edition ilquidditchattra0000rowl" [ref=e586]
+                      - link "Cover of edition quidditchtravesd0000jkro" [ref=e587] [cursor=pointer]:
+                        - /url: /works/OL8119615W/Quidditch_Through_the_Ages?edition=ia:quidditchtravesd0000jkro
+                        - img "Cover of edition quidditchtravesd0000jkro" [ref=e588]
+                    - generic [ref=e589]:
+                      - text: First published in 2001
+                      - generic [ref=e590]:
+                        - link "32 editions" [ref=e591] [cursor=pointer]:
+                          - /url: /works/OL8119615W/Quidditch_Through_the_Ages?edition=key%3A/books/OL32136350M&mode=all#editions-list
+                        - text: ","
+                      - link "11 ebooks" [ref=e593] [cursor=pointer]:
+                        - /url: /works/OL8119615W/Quidditch_Through_the_Ages?edition=key%3A/books/OL32136350M&mode=all#editions-list
+                - generic [ref=e594]:
+                  - generic [ref=e596] [cursor=pointer]:
+                    - link "Borrow" [ref=e597]:
+                      - /url: /borrow/ia/quidditchthrough0000whis?ref=ol
+                    - group [ref=e598]
+                  - generic [ref=e602] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e605]
+                    - link [ref=e606]:
+                      - /url: javascript:;
+            - listitem [ref=e608]:
+              - generic [ref=e609]:
+                - generic [ref=e610]:
+                  - 'link "Cover of: The Cuckoo''s Calling" [ref=e611] [cursor=pointer]':
+                    - /url: /works/OL16806416W/The_Cuckoo's_Calling?edition=key%3A/books/OL33870353M
+                    - 'img "Cover of: The Cuckoo''s Calling"'
+                  - link "Preview" [ref=e613] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e614]:
+                  - heading "The Cuckoo's Calling" [level=3] [ref=e616]:
+                    - link "The Cuckoo's Calling" [ref=e617] [cursor=pointer]:
+                      - /url: /works/OL16806416W/The_Cuckoo's_Calling?edition=key%3A/books/OL33870353M
+                  - generic [ref=e618]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e619] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e620]:
+                    - generic [ref=e621]:
+                      - link "Cover of edition cuckooscalling0000galb_q0c9" [ref=e622] [cursor=pointer]:
+                        - /url: /works/OL16806416W/The_Cuckoo's_Calling?edition=ia:cuckooscalling0000galb_q0c9
+                        - img "Cover of edition cuckooscalling0000galb_q0c9" [ref=e623]
+                      - link "Cover of edition cuckooscalling0000galb_y3c3" [ref=e624] [cursor=pointer]:
+                        - /url: /works/OL16806416W/The_Cuckoo's_Calling?edition=ia:cuckooscalling0000galb_y3c3
+                        - img "Cover of edition cuckooscalling0000galb_y3c3" [ref=e625]
+                      - link "Cover of edition lappelducoucouro0000galb_t3f2" [ref=e626] [cursor=pointer]:
+                        - /url: /works/OL16806416W/The_Cuckoo's_Calling?edition=ia:lappelducoucouro0000galb_t3f2
+                        - img "Cover of edition lappelducoucouro0000galb_t3f2" [ref=e627]
+                      - link "Cover of edition lappelducoucouro0000galb" [ref=e628] [cursor=pointer]:
+                        - /url: /works/OL16806416W/The_Cuckoo's_Calling?edition=ia:lappelducoucouro0000galb
+                        - img "Cover of edition lappelducoucouro0000galb" [ref=e629]
+                      - link "Cover of edition cuckooscalling0000galb_y9j0" [ref=e630] [cursor=pointer]:
+                        - /url: /works/OL16806416W/The_Cuckoo's_Calling?edition=ia:cuckooscalling0000galb_y9j0
+                        - img "Cover of edition cuckooscalling0000galb_y9j0" [ref=e631]
+                    - generic [ref=e632]:
+                      - text: First published in 2013
+                      - generic [ref=e633]:
+                        - link "28 editions" [ref=e634] [cursor=pointer]:
+                          - /url: /works/OL16806416W/The_Cuckoo's_Calling?edition=key%3A/books/OL33870353M&mode=all#editions-list
+                        - text: ","
+                      - link "10 ebooks" [ref=e636] [cursor=pointer]:
+                        - /url: /works/OL16806416W/The_Cuckoo's_Calling?edition=key%3A/books/OL33870353M&mode=all#editions-list
+                - generic [ref=e637]:
+                  - link "Preview Only" [ref=e640] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e643] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e646]
+                    - link [ref=e647]:
+                      - /url: javascript:;
+            - listitem [ref=e649]:
+              - generic [ref=e650]:
+                - generic [ref=e651]:
+                  - 'link "Cover of: Career of evil" [ref=e652] [cursor=pointer]':
+                    - /url: /works/OL17864259W/Career_of_Evil?edition=key%3A/books/OL26447172M
+                    - 'img "Cover of: Career of evil"'
+                  - link "Preview" [ref=e654] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e655]:
+                  - heading "Career of evil" [level=3] [ref=e657]:
+                    - link "Career of evil" [ref=e658] [cursor=pointer]:
+                      - /url: /works/OL17864259W/Career_of_Evil?edition=key%3A/books/OL26447172M
+                  - generic [ref=e659]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e660] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                    - text: and
+                    - link "Robert Galbraith" [ref=e661] [cursor=pointer]:
+                      - /url: /authors/OL10720328A/Robert_Galbraith
+                  - generic [ref=e662]:
+                    - generic [ref=e663]:
+                      - link "Cover of edition lacarrieredumalr0000galb" [ref=e664] [cursor=pointer]:
+                        - /url: /works/OL17864259W/Career_of_Evil?edition=ia:lacarrieredumalr0000galb
+                        - img "Cover of edition lacarrieredumalr0000galb" [ref=e665]
+                      - link "Cover of edition careerofevil00galb" [ref=e666] [cursor=pointer]:
+                        - /url: /works/OL17864259W/Career_of_Evil?edition=ia:careerofevil00galb
+                        - img "Cover of edition careerofevil00galb" [ref=e667]
+                      - link "Cover of edition careerofevil0000galb_y5r0" [ref=e668] [cursor=pointer]:
+                        - /url: /works/OL17864259W/Career_of_Evil?edition=ia:careerofevil0000galb_y5r0
+                        - img "Cover of edition careerofevil0000galb_y5r0" [ref=e669]
+                      - link "Cover of edition careerofevil0000galb_h5b5" [ref=e670] [cursor=pointer]:
+                        - /url: /works/OL17864259W/Career_of_Evil?edition=ia:careerofevil0000galb_h5b5
+                        - img "Cover of edition careerofevil0000galb_h5b5" [ref=e671]
+                      - link "Cover of edition careerofevil0000galb_r8k4" [ref=e672] [cursor=pointer]:
+                        - /url: /works/OL17864259W/Career_of_Evil?edition=ia:careerofevil0000galb_r8k4
+                        - img "Cover of edition careerofevil0000galb_r8k4" [ref=e673]
+                    - generic [ref=e674]:
+                      - text: First published in 2015
+                      - generic [ref=e675]:
+                        - link "25 editions" [ref=e676] [cursor=pointer]:
+                          - /url: /works/OL17864259W/Career_of_Evil?edition=key%3A/books/OL26447172M&mode=all#editions-list
+                        - text: ","
+                      - link "7 ebooks" [ref=e678] [cursor=pointer]:
+                        - /url: /works/OL17864259W/Career_of_Evil?edition=key%3A/books/OL26447172M&mode=all#editions-list
+                - generic [ref=e679]:
+                  - link "Preview Only" [ref=e682] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e685] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e688]
+                    - link [ref=e689]:
+                      - /url: javascript:;
+            - listitem [ref=e691]:
+              - generic [ref=e692]:
+                - generic [ref=e693]:
+                  - 'link "Cover of: The Silkworm" [ref=e694] [cursor=pointer]':
+                    - /url: /works/OL17324632W/The_Silkworm?edition=key%3A/books/OL34131874M
+                    - 'img "Cover of: The Silkworm"'
+                  - link "Preview" [ref=e696] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e697]:
+                  - heading "The Silkworm" [level=3] [ref=e699]:
+                    - link "The Silkworm" [ref=e700] [cursor=pointer]:
+                      - /url: /works/OL17324632W/The_Silkworm?edition=key%3A/books/OL34131874M
+                  - generic [ref=e701]:
+                    - text: by
+                    - link "J.K. Rowling" [ref=e702] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J.K._Rowling
+                  - generic [ref=e703]:
+                    - generic [ref=e704]:
+                      - link "Cover of edition silkworm0000galb_u3c0" [ref=e705] [cursor=pointer]:
+                        - /url: /works/OL17324632W/The_Silkworm?edition=ia:silkworm0000galb_u3c0
+                        - img "Cover of edition silkworm0000galb_u3c0" [ref=e706]
+                      - link "Cover of edition leverasoieroman0000galb" [ref=e707] [cursor=pointer]:
+                        - /url: /works/OL17324632W/The_Silkworm?edition=ia:leverasoieroman0000galb
+                        - img "Cover of edition leverasoieroman0000galb" [ref=e708]
+                      - link "Cover of edition silkworm0000galb_g5n7" [ref=e709] [cursor=pointer]:
+                        - /url: /works/OL17324632W/The_Silkworm?edition=ia:silkworm0000galb_g5n7
+                        - img "Cover of edition silkworm0000galb_g5n7" [ref=e710]
+                      - link "Cover of edition silkworm0000galb" [ref=e711] [cursor=pointer]:
+                        - /url: /works/OL17324632W/The_Silkworm?edition=ia:silkworm0000galb
+                        - img "Cover of edition silkworm0000galb" [ref=e712]
+                      - link "Cover of edition isbn_9780316206877" [ref=e713] [cursor=pointer]:
+                        - /url: /works/OL17324632W/The_Silkworm?edition=ia:isbn_9780316206877
+                        - img "Cover of edition isbn_9780316206877" [ref=e714]
+                    - generic [ref=e715]:
+                      - text: First published in 2014
+                      - generic [ref=e716]:
+                        - link "22 editions" [ref=e717] [cursor=pointer]:
+                          - /url: /works/OL17324632W/The_Silkworm?edition=key%3A/books/OL34131874M&mode=all#editions-list
+                        - text: ","
+                      - link "6 ebooks" [ref=e719] [cursor=pointer]:
+                        - /url: /works/OL17324632W/The_Silkworm?edition=key%3A/books/OL34131874M&mode=all#editions-list
+                - generic [ref=e720]:
+                  - link "Preview Only" [ref=e723] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e726] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e729]
+                    - link [ref=e730]:
+                      - /url: javascript:;
+            - listitem [ref=e732]:
+              - generic [ref=e733]:
+                - generic [ref=e734]:
+                  - 'link "Cover of: Lethal White" [ref=e735] [cursor=pointer]':
+                    - /url: /works/OL17929558W/Lethal_White?edition=key%3A/books/OL32784616M
+                    - 'img "Cover of: Lethal White"'
+                  - link "Preview" [ref=e737] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e738]:
+                  - heading "Lethal White" [level=3] [ref=e740]:
+                    - link "Lethal White" [ref=e741] [cursor=pointer]:
+                      - /url: /works/OL17929558W/Lethal_White?edition=key%3A/books/OL32784616M
+                  - generic [ref=e742]:
+                    - text: by
+                    - link "Robert Galbraith" [ref=e743] [cursor=pointer]:
+                      - /url: /authors/OL1960016A/Robert_Galbraith
+                    - text: ","
+                    - link "J. K. Rowling" [ref=e744] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                    - text: ","
+                    - link "Robert Glenister" [ref=e745] [cursor=pointer]:
+                      - /url: /authors/OL8042044A/Robert_Glenister
+                    - text: ", and"
+                    - link "Robert Galbraith" [ref=e746] [cursor=pointer]:
+                      - /url: /authors/OL10720328A/Robert_Galbraith
+                  - generic [ref=e747]:
+                    - generic [ref=e748]:
+                      - link "Cover of edition lethalwhite0000galb_l1z9" [ref=e749] [cursor=pointer]:
+                        - /url: /works/OL17929558W/Lethal_White?edition=ia:lethalwhite0000galb_l1z9
+                        - img "Cover of edition lethalwhite0000galb_l1z9" [ref=e750]
+                      - link "Cover of edition lethalwhite0000galb_k5o3" [ref=e751] [cursor=pointer]:
+                        - /url: /works/OL17929558W/Lethal_White?edition=ia:lethalwhite0000galb_k5o3
+                        - img "Cover of edition lethalwhite0000galb_k5o3" [ref=e752]
+                      - link "Cover of edition lethalwhite0000galb_k4h0" [ref=e753] [cursor=pointer]:
+                        - /url: /works/OL17929558W/Lethal_White?edition=ia:lethalwhite0000galb_k4h0
+                        - img "Cover of edition lethalwhite0000galb_k4h0" [ref=e754]
+                      - link "Cover of edition lethalwhite0000galb" [ref=e755] [cursor=pointer]:
+                        - /url: /works/OL17929558W/Lethal_White?edition=ia:lethalwhite0000galb
+                        - img "Cover of edition lethalwhite0000galb" [ref=e756]
+                      - link "Cover of edition lethalwhite0000galb_l4l0" [ref=e757] [cursor=pointer]:
+                        - /url: /works/OL17929558W/Lethal_White?edition=ia:lethalwhite0000galb_l4l0
+                        - img "Cover of edition lethalwhite0000galb_l4l0" [ref=e758]
+                    - generic [ref=e759]:
+                      - text: First published in 2018
+                      - generic [ref=e760]:
+                        - link "20 editions" [ref=e761] [cursor=pointer]:
+                          - /url: /works/OL17929558W/Lethal_White?edition=key%3A/books/OL32784616M&mode=all#editions-list
+                        - text: ","
+                      - link "9 ebooks" [ref=e763] [cursor=pointer]:
+                        - /url: /works/OL17929558W/Lethal_White?edition=key%3A/books/OL32784616M&mode=all#editions-list
+                - generic [ref=e764]:
+                  - link "Preview Only" [ref=e767] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e770] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e773]
+                    - link [ref=e774]:
+                      - /url: javascript:;
+            - listitem [ref=e776]:
+              - generic [ref=e777]:
+                - 'link "Cover of: The Complete Harry Potter Collection (Books 1-7)" [ref=e779] [cursor=pointer]':
+                  - /url: /works/OL14981609W/Harry_Potter_(series)_1-7?edition=key%3A/books/OL27280126M
+                  - 'img "Cover of: The Complete Harry Potter Collection (Books 1-7)"'
+                - generic [ref=e780]:
+                  - generic [ref=e781]:
+                    - generic [ref=e782]:
+                      - link "Harry Potter" [ref=e783] [cursor=pointer]:
+                        - /url: /series/OL326110L/Harry_Potter
+                      - text: ": Book 1-7"
+                    - heading "The Complete Harry Potter Collection (Books 1-7)" [level=3] [ref=e784]:
+                      - link "The Complete Harry Potter Collection (Books 1-7)" [ref=e785] [cursor=pointer]:
+                        - /url: /works/OL14981609W/Harry_Potter_(series)_1-7?edition=key%3A/books/OL27280126M
+                  - generic [ref=e786]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e787] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e788]:
+                    - text: First published in 1999
+                    - link "16 editions" [ref=e790] [cursor=pointer]:
+                      - /url: /works/OL14981609W/Harry_Potter_(series)_1-7?edition=key%3A/books/OL27280126M&mode=all#editions-list
+                - generic [ref=e791]:
+                  - link "Locate" [ref=e794] [cursor=pointer]:
+                    - /url: /books/OL27280126M/-/borrow?action=locate
+                  - generic [ref=e797] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e800]
+                    - link [ref=e801]:
+                      - /url: javascript:;
+            - listitem [ref=e803]:
+              - generic [ref=e804]:
+                - generic [ref=e805]:
+                  - 'link "Cover of: Fantastic Beasts and Where to Find Them: The Original Screenplay" [ref=e806] [cursor=pointer]':
+                    - /url: /works/OL17597666W/Fantastic_Beasts_and_Where_to_Find_Them._The_Original_Screenplay?edition=key%3A/books/OL28002060M
+                    - 'img "Cover of: Fantastic Beasts and Where to Find Them: The Original Screenplay"'
+                  - link "Preview" [ref=e808] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                - generic [ref=e809]:
+                  - 'heading "Fantastic Beasts and Where to Find Them: The Original Screenplay" [level=3] [ref=e811]':
+                    - 'link "Fantastic Beasts and Where to Find Them: The Original Screenplay" [ref=e812] [cursor=pointer]':
+                      - /url: /works/OL17597666W/Fantastic_Beasts_and_Where_to_Find_Them._The_Original_Screenplay?edition=key%3A/books/OL28002060M
+                  - generic [ref=e813]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e814] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e815]:
+                    - generic [ref=e816]:
+                      - link "Cover of edition fantasticbeastsw0000rowl_d9u6" [ref=e817] [cursor=pointer]:
+                        - /url: /works/OL17597666W/Fantastic_Beasts_and_Where_to_Find_Them._The_Original_Screenplay?edition=ia:fantasticbeastsw0000rowl_d9u6
+                        - img "Cover of edition fantasticbeastsw0000rowl_d9u6" [ref=e818]
+                      - link "Cover of edition phantastischetie0000jkro" [ref=e819] [cursor=pointer]:
+                        - /url: /works/OL17597666W/Fantastic_Beasts_and_Where_to_Find_Them._The_Original_Screenplay?edition=ia:phantastischetie0000jkro
+                        - img "Cover of edition phantastischetie0000jkro" [ref=e820]
+                      - link "Cover of edition isbn_9788380082946" [ref=e821] [cursor=pointer]:
+                        - /url: /works/OL17597666W/Fantastic_Beasts_and_Where_to_Find_Them._The_Original_Screenplay?edition=ia:isbn_9788380082946
+                        - img "Cover of edition isbn_9788380082946" [ref=e822]
+                      - link "Cover of edition isbn_9782075084055" [ref=e823] [cursor=pointer]:
+                        - /url: /works/OL17597666W/Fantastic_Beasts_and_Where_to_Find_Them._The_Original_Screenplay?edition=ia:isbn_9782075084055
+                        - img "Cover of edition isbn_9782075084055" [ref=e824]
+                      - link "Cover of edition fantasticbeastsw0000rowl_v5z9" [ref=e825] [cursor=pointer]:
+                        - /url: /works/OL17597666W/Fantastic_Beasts_and_Where_to_Find_Them._The_Original_Screenplay?edition=ia:fantasticbeastsw0000rowl_v5z9
+                        - img "Cover of edition fantasticbeastsw0000rowl_v5z9" [ref=e826]
+                    - generic [ref=e827]:
+                      - text: First published in 2001
+                      - generic [ref=e828]:
+                        - link "14 editions" [ref=e829] [cursor=pointer]:
+                          - /url: /works/OL17597666W/Fantastic_Beasts_and_Where_to_Find_Them._The_Original_Screenplay?edition=key%3A/books/OL28002060M&mode=all#editions-list
+                        - text: ","
+                      - link "6 ebooks" [ref=e831] [cursor=pointer]:
+                        - /url: /works/OL17597666W/Fantastic_Beasts_and_Where_to_Find_Them._The_Original_Screenplay?edition=key%3A/books/OL28002060M&mode=all#editions-list
+                - generic [ref=e832]:
+                  - link "Preview Only" [ref=e835] [cursor=pointer]:
+                    - /url: "#bookPreview"
+                  - generic [ref=e838] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e841]
+                    - link [ref=e842]:
+                      - /url: javascript:;
+            - listitem [ref=e844]:
+              - generic [ref=e845]:
+                - 'link "Cover of: Fantastic Beasts: The Crimes of Grindelwald: The Original Screenplay" [ref=e847] [cursor=pointer]':
+                  - /url: /works/OL18011053W/Fantastic_Beasts?edition=key%3A/books/OL26589883M
+                  - 'img "Cover of: Fantastic Beasts: The Crimes of Grindelwald: The Original Screenplay"'
+                - generic [ref=e848]:
+                  - 'heading "Fantastic Beasts: The Crimes of Grindelwald: The Original Screenplay" [level=3] [ref=e850]':
+                    - 'link "Fantastic Beasts: The Crimes of Grindelwald: The Original Screenplay" [ref=e851] [cursor=pointer]':
+                      - /url: /works/OL18011053W/Fantastic_Beasts?edition=key%3A/books/OL26589883M
+                  - generic [ref=e852]:
+                    - text: by
+                    - link "J. K. Rowling" [ref=e853] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J._K._Rowling
+                  - generic [ref=e854]:
+                    - text: First published in 2014
+                    - link "12 editions" [ref=e856] [cursor=pointer]:
+                      - /url: /works/OL18011053W/Fantastic_Beasts?edition=key%3A/books/OL26589883M&mode=all#editions-list
+                - generic [ref=e857]:
+                  - link "Locate" [ref=e860] [cursor=pointer]:
+                    - /url: /books/OL26589883M/-/borrow?action=locate
+                  - generic [ref=e863] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e866]
+                    - link [ref=e867]:
+                      - /url: javascript:;
+            - listitem [ref=e869]:
+              - generic [ref=e870]:
+                - 'link "Cover of: The Ickabog" [ref=e872] [cursor=pointer]':
+                  - /url: /works/OL21156586W/The_Ickabog?edition=key%3A/books/OL37060898M
+                  - 'img "Cover of: The Ickabog"'
+                - generic [ref=e873]:
+                  - heading "The Ickabog" [level=3] [ref=e875]:
+                    - link "The Ickabog" [ref=e876] [cursor=pointer]:
+                      - /url: /works/OL21156586W/The_Ickabog?edition=key%3A/books/OL37060898M
+                  - generic [ref=e877]:
+                    - text: by
+                    - link "J.K. Rowling" [ref=e878] [cursor=pointer]:
+                      - /url: /authors/OL23919A/J.K._Rowling
+                    - text: and
+                    - link "Clémentine Beauvais" [ref=e879] [cursor=pointer]:
+                      - /url: /authors/OL7415419A/Clémentine_Beauvais
+                  - generic [ref=e880]:
+                    - text: First published in 2020
+                    - link "12 editions" [ref=e882] [cursor=pointer]:
+                      - /url: /works/OL21156586W/The_Ickabog?edition=key%3A/books/OL37060898M&mode=all#editions-list
+                - generic [ref=e883]:
+                  - link "Locate" [ref=e886] [cursor=pointer]:
+                    - /url: /books/OL37060898M/-/borrow?action=locate
+                  - generic [ref=e889] [cursor=pointer]:
+                    - button "Add to List" [disabled] [ref=e892]
+                    - link [ref=e893]:
+                      - /url: javascript:;
+          - navigation "Pagination" [ref=e897]:
+            - link "Page 1, current page" [ref=e898]:
+              - /url: /authors/OL23919A/J._K._Rowling
+              - text: "1"
+            - link "Go to page 2" [ref=e899] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?page=2
+              - text: "2"
+            - link "Go to page 3" [ref=e900] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?page=3
+              - text: "3"
+            - link "Go to page 4" [ref=e901] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?page=4
+              - text: "4"
+            - generic [ref=e902]: •••
+            - link "Go to page 21" [ref=e903] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?page=21
+              - text: "21"
+            - link "Go to next page" [ref=e904] [cursor=pointer]:
+              - /url: /authors/OL23919A/J._K._Rowling?page=2
+              - img [ref=e905]
+      - generic [ref=e907]:
+        - generic [ref=e909]:
+          - generic "Pull up a larger author photo" [ref=e913]:
+            - img "Photo of J. K. Rowling" [ref=e914]
+          - paragraph [ref=e915]: British author and philanthropist (born 1965)
+          - table [ref=e916]:
+            - rowgroup [ref=e917]:
+              - row "Born 31 July 1965" [ref=e918]:
+                - cell "Born" [ref=e919]:
+                  - strong [ref=e920]: Born
+                - cell "31 July 1965" [ref=e921]
+          - separator [ref=e922]
+          - generic [ref=e923]:
+            - link "View on Wikipedia" [ref=e924] [cursor=pointer]:
+              - /url: https://en.wikipedia.org/wiki/J._K._Rowling
+            - link "View on Wikidata" [ref=e925] [cursor=pointer]:
+              - /url: https://www.wikidata.org/wiki/Q34660
+        - generic [ref=e926]:
+          - heading "Subjects" [level=3] [ref=e927]
+          - group [ref=e928]:
+            - generic:
+              - link "Children's fiction" [ref=e930] [cursor=pointer]:
+                - /url: /subjects/children's_fiction
+                - generic [ref=e931]:
+                  - generic: Children's fiction
+              - link "Magic" [ref=e933] [cursor=pointer]:
+                - /url: /subjects/magic
+                - generic [ref=e934]:
+                  - generic: Magic
+              - link "Fantasy fiction" [ref=e936] [cursor=pointer]:
+                - /url: /subjects/fantasy_fiction
+                - generic [ref=e937]:
+                  - generic: Fantasy fiction
+              - link "Wizards" [ref=e939] [cursor=pointer]:
+                - /url: /subjects/wizards
+                - generic [ref=e940]:
+                  - generic: Wizards
+              - link "Fiction" [ref=e942] [cursor=pointer]:
+                - /url: /subjects/fiction
+                - generic [ref=e943]:
+                  - generic: Fiction
+              - link "Wizards, fiction" [ref=e945] [cursor=pointer]:
+                - /url: /subjects/wizards,_fiction
+                - generic [ref=e946]:
+                  - generic: Wizards, fiction
+              - link "England, fiction" [ref=e948] [cursor=pointer]:
+                - /url: /subjects/england,_fiction
+                - generic [ref=e949]:
+                  - generic: England, fiction
+              - link "Juvenile fiction" [ref=e951] [cursor=pointer]:
+                - /url: /subjects/juvenile_fiction
+                - generic [ref=e952]:
+                  - generic: Juvenile fiction
+              - link "New York Times bestseller" [ref=e954] [cursor=pointer]:
+                - /url: /subjects/new_york_times_bestseller
+                - generic [ref=e955]:
+                  - generic: New York Times bestseller
+              - link "Magic, fiction" [ref=e957] [cursor=pointer]:
+                - /url: /subjects/magic,_fiction
+                - generic [ref=e958]:
+                  - generic: Magic, fiction
+              - link "Potter, harry (fictitious character), fiction" [ref=e960] [cursor=pointer]:
+                - /url: /subjects/potter,_harry_(fictitious_character),_fiction
+                - generic [ref=e961]:
+                  - generic: Potter, harry (fictitious character), fiction
+              - link "Hogwarts School of Witchcraft and Wizardry (Imaginary organization)" [ref=e963] [cursor=pointer]:
+                - /url: /subjects/hogwarts_school_of_witchcraft_and_wizardry_(imaginary_organization)
+                - generic [ref=e964]:
+                  - generic: Hogwarts School of Witchcraft and Wizardry (Imaginary organization)
+              - link "Hogwarts school of witchcraft and wizardry (imaginary organization), fiction" [ref=e966] [cursor=pointer]:
+                - /url: /subjects/hogwarts_school_of_witchcraft_and_wizardry_(imaginary_organization),_fiction
+                - generic [ref=e967]:
+                  - generic: Hogwarts school of witchcraft and wizardry (imaginary organization), fiction
+              - link "Schools, fiction" [ref=e969] [cursor=pointer]:
+                - /url: /subjects/schools,_fiction
+                - generic [ref=e970]:
+                  - generic: Schools, fiction
+              - link "Schools" [ref=e972] [cursor=pointer]:
+                - /url: /subjects/schools
+                - generic [ref=e973]:
+                  - generic: Schools
+              - link "Harry Potter (Fictitious character)" [ref=e975] [cursor=pointer]:
+                - /url: /subjects/harry_potter_(fictitious_character)
+                - generic [ref=e976]:
+                  - generic: Harry Potter (Fictitious character)
+              - link "Hogwarts School of Witchcraft and Wizardry (Imaginary place)" [ref=e978] [cursor=pointer]:
+                - /url: /subjects/hogwarts_school_of_witchcraft_and_wizardry_(imaginary_place)
+                - generic [ref=e979]:
+                  - generic: Hogwarts School of Witchcraft and Wizardry (Imaginary place)
+              - link "English literature" [ref=e981] [cursor=pointer]:
+                - /url: /subjects/english_literature
+                - generic [ref=e982]:
+                  - generic: English literature
+              - link "Fantasy" [ref=e984] [cursor=pointer]:
+                - /url: /subjects/fantasy
+                - generic [ref=e985]:
+                  - generic: Fantasy
+              - link "Ficción juvenil" [ref=e987] [cursor=pointer]:
+                - /url: /subjects/ficción_juvenil
+                - generic [ref=e988]:
+                  - generic: Ficción juvenil
+              - link "Fiction, fantasy, general" [ref=e990] [cursor=pointer]:
+                - /url: /subjects/fiction,_fantasy,_general
+                - generic [ref=e991]:
+                  - generic: Fiction, fantasy, general
+              - link "Character books" [ref=e993] [cursor=pointer]:
+                - /url: /subjects/character_books
+                - generic [ref=e994]:
+                  - generic: Character books
+              - link "Fantasy & Magic" [ref=e996] [cursor=pointer]:
+                - /url: /subjects/fantasy_&_magic
+                - generic [ref=e997]:
+                  - generic: Fantasy & Magic
+              - link "Romans, nouvelles, etc. pour la jeunesse" [ref=e999] [cursor=pointer]:
+                - /url: /subjects/romans,_nouvelles,_etc._pour_la_jeunesse
+                - generic [ref=e1000]:
+                  - generic: Romans, nouvelles, etc. pour la jeunesse
+              - link "Adventure and adventurers, fiction" [ref=e1002] [cursor=pointer]:
+                - /url: /subjects/adventure_and_adventurers,_fiction
+                - generic [ref=e1003]:
+                  - generic: Adventure and adventurers, fiction
+        - generic [ref=e1004]:
+          - heading "Places" [level=3] [ref=e1005]
+          - group [ref=e1006]:
+            - generic:
+              - link "England" [ref=e1008] [cursor=pointer]:
+                - /url: /subjects/place:england
+                - generic [ref=e1009]:
+                  - generic: England
+              - link "London" [ref=e1011] [cursor=pointer]:
+                - /url: /subjects/place:london
+                - generic [ref=e1012]:
+                  - generic: London
+              - link "Hogwarts School of Witchcraft and Wizardry" [ref=e1014] [cursor=pointer]:
+                - /url: /subjects/place:hogwarts_school_of_witchcraft_and_wizardry
+                - generic [ref=e1015]:
+                  - generic: Hogwarts School of Witchcraft and Wizardry
+              - link "Privet Drive" [ref=e1017] [cursor=pointer]:
+                - /url: /subjects/place:privet_drive
+                - generic [ref=e1018]:
+                  - generic: Privet Drive
+              - link "Hogwarts" [ref=e1020] [cursor=pointer]:
+                - /url: /subjects/place:hogwarts
+                - generic [ref=e1021]:
+                  - generic: Hogwarts
+              - link "Hogwarts School of Witchcraft and Wizardry (Imaginary place)" [ref=e1023] [cursor=pointer]:
+                - /url: /subjects/place:hogwarts_school_of_witchcraft_and_wizardry_(imaginary_place)
+                - generic [ref=e1024]:
+                  - generic: Hogwarts School of Witchcraft and Wizardry (Imaginary place)
+              - link "Angleterre" [ref=e1026] [cursor=pointer]:
+                - /url: /subjects/place:angleterre
+                - generic [ref=e1027]:
+                  - generic: Angleterre
+              - link "Hogwarts School of Witchcraft and Wizardry (Imaginary organization)" [ref=e1029] [cursor=pointer]:
+                - /url: /subjects/place:hogwarts_school_of_witchcraft_and_wizardry_(imaginary_organization)
+                - generic [ref=e1030]:
+                  - generic: Hogwarts School of Witchcraft and Wizardry (Imaginary organization)
+              - link "4 Privet Drive" [ref=e1032] [cursor=pointer]:
+                - /url: /subjects/place:4_privet_drive
+                - generic [ref=e1033]:
+                  - generic: 4 Privet Drive
+              - link "Anglija" [ref=e1035] [cursor=pointer]:
+                - /url: /subjects/place:anglija
+                - generic [ref=e1036]:
+                  - generic: Anglija
+              - link "Azkaban" [ref=e1038] [cursor=pointer]:
+                - /url: /subjects/place:azkaban
+                - generic [ref=e1039]:
+                  - generic: Azkaban
+              - link "Britain" [ref=e1041] [cursor=pointer]:
+                - /url: /subjects/place:britain
+                - generic [ref=e1042]:
+                  - generic: Britain
+              - link "Diagon Alley" [ref=e1044] [cursor=pointer]:
+                - /url: /subjects/place:diagon_alley
+                - generic [ref=e1045]:
+                  - generic: Diagon Alley
+              - link "Forbidden Forest" [ref=e1047] [cursor=pointer]:
+                - /url: /subjects/place:forbidden_forest
+                - generic [ref=e1048]:
+                  - generic: Forbidden Forest
+              - link "Godric's Hollow" [ref=e1050] [cursor=pointer]:
+                - /url: /subjects/place:godric's_hollow
+                - generic [ref=e1051]:
+                  - generic: Godric's Hollow
+              - link "Grimmauld Place" [ref=e1053] [cursor=pointer]:
+                - /url: /subjects/place:grimmauld_place
+                - generic [ref=e1054]:
+                  - generic: Grimmauld Place
+              - link "Gringotts Wizarding Bank" [ref=e1056] [cursor=pointer]:
+                - /url: /subjects/place:gringotts_wizarding_bank
+                - generic [ref=e1057]:
+                  - generic: Gringotts Wizarding Bank
+              - link "Hogwarts Schools of Witchcraft and Wizardry" [ref=e1059] [cursor=pointer]:
+                - /url: /subjects/place:hogwarts_schools_of_witchcraft_and_wizardry
+                - generic [ref=e1060]:
+                  - generic: Hogwarts Schools of Witchcraft and Wizardry
+              - link "Inglaterra" [ref=e1062] [cursor=pointer]:
+                - /url: /subjects/place:inglaterra
+                - generic [ref=e1063]:
+                  - generic: Inglaterra
+              - link "Ireland" [ref=e1065] [cursor=pointer]:
+                - /url: /subjects/place:ireland
+                - generic [ref=e1066]:
+                  - generic: Ireland
+              - link "King's Cross Station" [ref=e1068] [cursor=pointer]:
+                - /url: /subjects/place:king's_cross_station
+                - generic [ref=e1069]:
+                  - generic: King's Cross Station
+              - link "Leaky Cauldron" [ref=e1071] [cursor=pointer]:
+                - /url: /subjects/place:leaky_cauldron
+                - generic [ref=e1072]:
+                  - generic: Leaky Cauldron
+              - link "London (England)" [ref=e1074] [cursor=pointer]:
+                - /url: /subjects/place:london_(england)
+                - generic [ref=e1075]:
+                  - generic: London (England)
+              - link "Platform Nine and Three-quarters" [ref=e1077] [cursor=pointer]:
+                - /url: /subjects/place:platform_nine_and_three-quarters
+                - generic [ref=e1078]:
+                  - generic: Platform Nine and Three-quarters
+              - link "Scottland" [ref=e1080] [cursor=pointer]:
+                - /url: /subjects/place:scottland
+                - generic [ref=e1081]:
+                  - generic: Scottland
+        - generic [ref=e1082]:
+          - heading "People" [level=3] [ref=e1083]
+          - group [ref=e1084]:
+            - generic:
+              - link "Harry Potter" [ref=e1086] [cursor=pointer]:
+                - /url: /subjects/person:harry_potter
+                - generic [ref=e1087]:
+                  - generic: Harry Potter
+              - link "Harry Potter (Fictitious character)" [ref=e1089] [cursor=pointer]:
+                - /url: /subjects/person:harry_potter_(fictitious_character)
+                - generic [ref=e1090]:
+                  - generic: Harry Potter (Fictitious character)
+              - link "Hermione Granger" [ref=e1092] [cursor=pointer]:
+                - /url: /subjects/person:hermione_granger
+                - generic [ref=e1093]:
+                  - generic: Hermione Granger
+              - link "Ron Weasley" [ref=e1095] [cursor=pointer]:
+                - /url: /subjects/person:ron_weasley
+                - generic [ref=e1096]:
+                  - generic: Ron Weasley
+              - link "Ron Weasly" [ref=e1098] [cursor=pointer]:
+                - /url: /subjects/person:ron_weasly
+                - generic [ref=e1099]:
+                  - generic: Ron Weasly
+              - link "Hermine Granger" [ref=e1101] [cursor=pointer]:
+                - /url: /subjects/person:hermine_granger
+                - generic [ref=e1102]:
+                  - generic: Hermine Granger
+              - link "Albus Dumbledore" [ref=e1104] [cursor=pointer]:
+                - /url: /subjects/person:albus_dumbledore
+                - generic [ref=e1105]:
+                  - generic: Albus Dumbledore
+              - link "Hagrid" [ref=e1107] [cursor=pointer]:
+                - /url: /subjects/person:hagrid
+                - generic [ref=e1108]:
+                  - generic: Hagrid
+              - link "Draco Malfoy" [ref=e1110] [cursor=pointer]:
+                - /url: /subjects/person:draco_malfoy
+                - generic [ref=e1111]:
+                  - generic: Draco Malfoy
+              - link "Lord Voldemort" [ref=e1113] [cursor=pointer]:
+                - /url: /subjects/person:lord_voldemort
+                - generic [ref=e1114]:
+                  - generic: Lord Voldemort
+              - link "Dumbledore" [ref=e1116] [cursor=pointer]:
+                - /url: /subjects/person:dumbledore
+                - generic [ref=e1117]:
+                  - generic: Dumbledore
+              - link "Ginny Weasley" [ref=e1119] [cursor=pointer]:
+                - /url: /subjects/person:ginny_weasley
+                - generic [ref=e1120]:
+                  - generic: Ginny Weasley
+              - link "Severus Snape" [ref=e1122] [cursor=pointer]:
+                - /url: /subjects/person:severus_snape
+                - generic [ref=e1123]:
+                  - generic: Severus Snape
+              - link "Dudley Dursley" [ref=e1125] [cursor=pointer]:
+                - /url: /subjects/person:dudley_dursley
+                - generic [ref=e1126]:
+                  - generic: Dudley Dursley
+              - link "Fred Weasley" [ref=e1128] [cursor=pointer]:
+                - /url: /subjects/person:fred_weasley
+                - generic [ref=e1129]:
+                  - generic: Fred Weasley
+              - link "J. K. Rowling" [ref=e1131] [cursor=pointer]:
+                - /url: /subjects/person:j._k._rowling
+                - generic [ref=e1132]:
+                  - generic: J. K. Rowling
+              - link "Neville Longbottom" [ref=e1134] [cursor=pointer]:
+                - /url: /subjects/person:neville_longbottom
+                - generic [ref=e1135]:
+                  - generic: Neville Longbottom
+              - link "Voldemort" [ref=e1137] [cursor=pointer]:
+                - /url: /subjects/person:voldemort
+                - generic [ref=e1138]:
+                  - generic: Voldemort
+              - link "Aberforth" [ref=e1140] [cursor=pointer]:
+                - /url: /subjects/person:aberforth
+                - generic [ref=e1141]:
+                  - generic: Aberforth
+              - link "Argus Filch" [ref=e1143] [cursor=pointer]:
+                - /url: /subjects/person:argus_filch
+                - generic [ref=e1144]:
+                  - generic: Argus Filch
+              - link "Ariana Dumbledore" [ref=e1146] [cursor=pointer]:
+                - /url: /subjects/person:ariana_dumbledore
+                - generic [ref=e1147]:
+                  - generic: Ariana Dumbledore
+              - link "Aunts" [ref=e1149] [cursor=pointer]:
+                - /url: /subjects/person:aunts
+                - generic [ref=e1150]:
+                  - generic: Aunts
+              - link "Bathilda Bagshot" [ref=e1152] [cursor=pointer]:
+                - /url: /subjects/person:bathilda_bagshot
+                - generic [ref=e1153]:
+                  - generic: Bathilda Bagshot
+              - link "Bellatrix Lestrange" [ref=e1155] [cursor=pointer]:
+                - /url: /subjects/person:bellatrix_lestrange
+                - generic [ref=e1156]:
+                  - generic: Bellatrix Lestrange
+              - link "Blaise Zabini" [ref=e1158] [cursor=pointer]:
+                - /url: /subjects/person:blaise_zabini
+                - generic [ref=e1159]:
+                  - generic: Blaise Zabini
+        - generic [ref=e1160]:
+          - heading "Time" [level=3] [ref=e1161]
+          - group [ref=e1162]:
+            - generic:
+              - link "Contemporary" [ref=e1164] [cursor=pointer]:
+                - /url: /subjects/time:contemporary
+                - generic [ref=e1165]:
+                  - generic: Contemporary
+              - link "Late 1990s" [ref=e1167] [cursor=pointer]:
+                - /url: /subjects/time:late_1990s
+                - generic [ref=e1168]:
+                  - generic: Late 1990s
+              - link "1987-" [ref=e1170] [cursor=pointer]:
+                - /url: /subjects/time:1987-
+                - generic [ref=e1171]:
+                  - generic: 1987-
+              - link "1990" [ref=e1173] [cursor=pointer]:
+                - /url: /subjects/time:1990
+                - generic [ref=e1174]:
+                  - generic: "1990"
+              - link "1990s" [ref=e1176] [cursor=pointer]:
+                - /url: /subjects/time:1990s
+                - generic [ref=e1177]:
+                  - generic: 1990s
+              - link "1996" [ref=e1179] [cursor=pointer]:
+                - /url: /subjects/time:1996
+                - generic [ref=e1180]:
+                  - generic: "1996"
+              - link "2000-2009" [ref=e1182] [cursor=pointer]:
+                - /url: /subjects/time:2000-2009
+                - generic [ref=e1183]:
+                  - generic: 2000-2009
+              - link "Britain" [ref=e1185] [cursor=pointer]:
+                - /url: /subjects/time:britain
+                - generic [ref=e1186]:
+                  - generic: Britain
+              - link "modern day" [ref=e1188] [cursor=pointer]:
+                - /url: /subjects/time:modern_day
+                - generic [ref=e1189]:
+                  - generic: modern day
+        - generic [ref=e1194] [cursor=pointer]:
+          - link "Add to List" [ref=e1196]:
+            - /url: /account/login?redirect=/authors/OL23919A/J._K._Rowling
+            - heading "Add to List" [level=3] [ref=e1197]
+          - link [ref=e1198]:
+            - /url: javascript:;
+        - generic [ref=e1200]:
+          - heading "ID Numbers" [level=3] [ref=e1201]
+          - list [ref=e1202]:
+            - listitem [ref=e1203]: "OLID: OL23919A"
+            - listitem [ref=e1204]:
+              - text: "Amazon ID:"
+              - link "B000AP9A6K" [ref=e1205] [cursor=pointer]:
+                - /url: https://www.amazon.com/-/e/B000AP9A6K
+            - listitem [ref=e1206]:
+              - text: "GoodReads:"
+              - link "1077326" [ref=e1207] [cursor=pointer]:
+                - /url: https://www.goodreads.com/author/show/1077326
+            - listitem [ref=e1208]:
+              - text: "ISNI:"
+              - link "000000012148628X" [ref=e1209] [cursor=pointer]:
+                - /url: https://isni.org/isni/000000012148628X
+            - listitem [ref=e1210]:
+              - text: "IMDb:"
+              - link "nm0746830" [ref=e1211] [cursor=pointer]:
+                - /url: https://www.imdb.com/name/nm0746830
+            - listitem [ref=e1212]:
+              - text: "Library of Congress Names:"
+              - link "n97108433" [ref=e1213] [cursor=pointer]:
+                - /url: https://id.loc.gov/authorities/names/n97108433
+            - listitem [ref=e1214]:
+              - text: "LibraryThing:"
+              - link "rowlingjk" [ref=e1215] [cursor=pointer]:
+                - /url: https://www.librarything.com/author/rowlingjk
+            - listitem [ref=e1216]:
+              - text: "MusicBrainz:"
+              - link "569c0d90-28dd-413b-83e4-aaa7c27e667b" [ref=e1217] [cursor=pointer]:
+                - /url: https://musicbrainz.org/artist/569c0d90-28dd-413b-83e4-aaa7c27e667b
+            - listitem [ref=e1218]:
+              - text: "SBN/ICCU (National Library Service of Italy):"
+              - link "RAVV104836" [ref=e1219] [cursor=pointer]:
+                - /url: https://opac.sbn.it/risultati-autori/-/opac-autori/detail/RAVV104836
+            - listitem [ref=e1220]:
+              - text: "Storygraph:"
+              - link "6ca9e5f3-d270-4ecf-a0eb-226d334c095e" [ref=e1221] [cursor=pointer]:
+                - /url: https://app.thestorygraph.com/authors/6ca9e5f3-d270-4ecf-a0eb-226d334c095e
+            - listitem [ref=e1222]:
+              - text: "VIAF:"
+              - link "116796842" [ref=e1223] [cursor=pointer]:
+                - /url: https://viaf.org/viaf/116796842
+            - listitem [ref=e1224]:
+              - text: "Wikidata:"
+              - link "Q34660" [ref=e1225] [cursor=pointer]:
+                - /url: https://www.wikidata.org/wiki/Q34660
+            - listitem [ref=e1226]:
+              - text: "Inventaire.io:"
+              - link "wd:Q34660" [ref=e1227] [cursor=pointer]:
+                - /url: https://inventaire.io/entity/wd:Q34660
+        - generic [ref=e1228]:
+          - heading "Links outside Open Library" [level=3] [ref=e1229]
+          - list [ref=e1230]:
+            - listitem [ref=e1231]:
+              - link "Official Site" [ref=e1232] [cursor=pointer]:
+                - /url: http://www.jkrowling.com/
+        - generic [ref=e1233]:
+          - heading "Alternative names" [level=3] [ref=e1234]
+          - list [ref=e1235]:
+            - listitem [ref=e1236]: Joanne Rowling
+            - listitem [ref=e1237]: Joanne K. Rowling
+            - listitem [ref=e1238]: Jo Murray
+            - listitem [ref=e1239]: Kennilworthy Whisp
+            - listitem [ref=e1240]: JK Rowling
+            - listitem [ref=e1241]: Robert Galbraith
+            - listitem [ref=e1242]: Джоан Роулінг
+            - listitem [ref=e1243]: Dzhoan Rouling
+            - listitem [ref=e1244]: J.K. Rowling
+            - listitem [ref=e1245]: ROWLING
+            - listitem [ref=e1246]: روبرت غالبريث - Robert Galbraith
+            - listitem [ref=e1247]: Rouling Dzh.K.
+            - listitem [ref=e1248]: Newt Scamander
+            - listitem [ref=e1249]: Newton Scamander
+            - listitem [ref=e1250]: J. K Rowling (creator) Jack Thorne
+            - listitem [ref=e1251]: J.k. Rowling
+            - listitem [ref=e1252]: Rowling.J.K.
+            - listitem [ref=e1253]: J K Rowling
+            - listitem [ref=e1254]: J. K Rowling
+            - listitem [ref=e1255]: J-K Rowling
+            - listitem [ref=e1256]: Joanne K Rowling
+            - listitem [ref=e1257]: J. K. ROWLING
+            - listitem [ref=e1258]: JK.Rowling
+            - listitem [ref=e1259]: J. K. Rowling Miles
+            - listitem [ref=e1260]: K. Rowling Joanne,K.Rowling
+            - listitem [ref=e1261]: J. K. J.K. Rowling
+            - listitem [ref=e1262]: j.k. rowling
+            - listitem [ref=e1263]: J.K... Rowling
+      - generic [ref=e1264]:
+        - text: "Download catalog record:"
+        - link "RDF" [ref=e1265] [cursor=pointer]:
+          - /url: /authors/OL23919A.rdf
+        - text: /
+        - link "JSON" [ref=e1266] [cursor=pointer]:
+          - /url: /authors/OL23919A.json
+  - contentinfo [ref=e1269]:
+    - generic [ref=e1270]:
+      - generic [ref=e1271]:
+        - generic [ref=e1272]:
+          - heading "Open Library" [level=2] [ref=e1273]
+          - list [ref=e1274]:
+            - listitem [ref=e1275]:
+              - link "Vision" [ref=e1276] [cursor=pointer]:
+                - /url: /about/vision
+            - listitem [ref=e1277]:
+              - link "Volunteer" [ref=e1278] [cursor=pointer]:
+                - /url: /volunteer
+            - listitem [ref=e1279]:
+              - link "Partner With Us" [ref=e1280] [cursor=pointer]:
+                - /url: /partner-with-us
+            - listitem [ref=e1281]:
+              - link "Careers" [ref=e1282] [cursor=pointer]:
+                - /url: https://archive.org/about/jobs.php
+            - listitem [ref=e1283]:
+              - link "Blog" [ref=e1284] [cursor=pointer]:
+                - /url: https://blog.openlibrary.org/
+            - listitem [ref=e1285]:
+              - link "Terms of Service" [ref=e1286] [cursor=pointer]:
+                - /url: https://archive.org/about/terms.php
+            - listitem [ref=e1287]:
+              - link "Donate" [ref=e1288] [cursor=pointer]:
+                - /url: https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton
+        - generic [ref=e1289]:
+          - heading "Discover" [level=2] [ref=e1290]
+          - list [ref=e1291]:
+            - listitem [ref=e1292]:
+              - link "Home" [ref=e1293] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e1294]:
+              - link "Books" [ref=e1295] [cursor=pointer]:
+                - /url: /search
+            - listitem [ref=e1296]:
+              - link "Authors" [ref=e1297] [cursor=pointer]:
+                - /url: /search/authors
+            - listitem [ref=e1298]:
+              - link "Subjects" [ref=e1299] [cursor=pointer]:
+                - /url: /subjects
+            - listitem [ref=e1300]:
+              - link "Collections" [ref=e1301] [cursor=pointer]:
+                - /url: /collections
+            - listitem [ref=e1302]:
+              - link "Advanced Search" [ref=e1303] [cursor=pointer]:
+                - /url: /advancedsearch
+            - listitem [ref=e1304]:
+              - link "Return to Top" [ref=e1305] [cursor=pointer]:
+                - /url: "#top"
+        - generic [ref=e1306]:
+          - heading "Develop" [level=2] [ref=e1307]
+          - list [ref=e1308]:
+            - listitem [ref=e1309]:
+              - link "Developer Center" [ref=e1310] [cursor=pointer]:
+                - /url: /developers
+            - listitem [ref=e1311]:
+              - link "API Documentation" [ref=e1312] [cursor=pointer]:
+                - /url: /developers/api
+            - listitem [ref=e1313]:
+              - link "Bulk Data Dumps" [ref=e1314] [cursor=pointer]:
+                - /url: /developers/dumps
+            - listitem [ref=e1315]:
+              - link "Writing Bots" [ref=e1316] [cursor=pointer]:
+                - /url: https://docs.openlibrary.org/developers/backend/writing-bots.html
+        - generic [ref=e1317]:
+          - heading "Help" [level=2] [ref=e1318]
+          - list [ref=e1319]:
+            - listitem [ref=e1320]:
+              - link "Help Center" [ref=e1321] [cursor=pointer]:
+                - /url: /help
+            - listitem [ref=e1322]:
+              - link "Contact Us" [ref=e1323] [cursor=pointer]:
+                - /url: mailto:openlibrary@archive.org?subject=Support Case
+            - listitem [ref=e1324]:
+              - link "Suggesting Edits" [ref=e1325] [cursor=pointer]:
+                - /url: /help/faq/editing
+            - listitem [ref=e1326]:
+              - link "Add a Book" [ref=e1327] [cursor=pointer]:
+                - /url: /books/add
+            - listitem [ref=e1328]:
+              - link "Release Notes" [ref=e1329] [cursor=pointer]:
+                - /url: https://github.com/internetarchive/openlibrary/releases
+          - complementary [ref=e1330]:
+            - link "Open Library on Bluesky" [ref=e1331] [cursor=pointer]:
+              - /url: https://bsky.app/profile/openlibrary.org
+              - img "Open Library on Bluesky" [ref=e1332]
+            - link "Open Library on Twitter" [ref=e1333] [cursor=pointer]:
+              - /url: https://twitter.com/OpenLibrary
+              - img "Open Library on Twitter" [ref=e1334]
+            - link "Open Library on GitHub" [ref=e1335] [cursor=pointer]:
+              - /url: https://github.com/internetarchive/openlibrary
+              - img "Open Library on GitHub" [ref=e1336]
+        - generic [ref=e1337]:
+          - heading "Change Website Language" [level=2] [ref=e1338]
+          - list [ref=e1339]:
+            - listitem [ref=e1340]:
+              - link "العربية (ar)" [ref=e1341] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1342]:
+              - link "Čeština (cs)" [ref=e1343] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1344]:
+              - link "Deutsch (de)" [ref=e1345] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1346]:
+              - link "English (en)" [ref=e1347] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1348]:
+              - link "Español (es)" [ref=e1349] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1350]:
+              - link "Français (fr)" [ref=e1351] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1352]:
+              - link "हिंदी (hi)" [ref=e1353] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1354]:
+              - link "Hrvatski (hr)" [ref=e1355] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1356]:
+              - link "Italiano (it)" [ref=e1357] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1358]:
+              - link "Português (pt)" [ref=e1359] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1360]:
+              - link "Română (ro)" [ref=e1361] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1362]:
+              - link "Sardu (sc)" [ref=e1363] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1364]:
+              - link "తెలుగు (te)" [ref=e1365] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1366]:
+              - link "Українська (uk)" [ref=e1367] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1368]:
+              - link "中文 (zh)" [ref=e1369] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e1370]:
+              - link "Filipino (tl)" [ref=e1371] [cursor=pointer]:
+                - /url: "#"
+      - separator [ref=e1372]
+      - generic [ref=e1373]:
+        - img "Open Library logo"
+        - generic [ref=e1375]:
+          - text: Open Library is an initiative of the
+          - link "Internet Archive" [ref=e1376] [cursor=pointer]:
+            - /url: //archive.org/
+          - text: ", a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form. Other"
+          - link "projects" [ref=e1377] [cursor=pointer]:
+            - /url: //archive.org/projects/
+          - text: include the
+          - link "Wayback Machine" [ref=e1378] [cursor=pointer]:
+            - /url: //archive.org/web/
+          - text: ","
+          - link "archive.org" [ref=e1379] [cursor=pointer]:
+            - /url: //archive.org/
+          - text: and
+          - link "archive-it.org" [ref=e1380] [cursor=pointer]:
+            - /url: //archive-it.org
+        - generic [ref=e1382]:
+          - text: version
+          - link "dde46f6" [ref=e1383] [cursor=pointer]:
+            - /url: https://github.com/internetarchive/openlibrary/commit/dde46f6
+```

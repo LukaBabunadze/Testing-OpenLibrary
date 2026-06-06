@@ -1,0 +1,501 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: student-written.spec.js >> Student-Written: Edge Cases Found by Manual Exploration >> random book link redirects to a valid works page
+- Location: tests/student-written.spec.js:199:3
+
+# Error details
+
+```
+Error: expect(received).toContain(expected) // indexOf
+
+Expected substring: "/works/"
+Received string:    "https://openlibrary.org/books/OL7050249M/Polly_and_Eleanor"
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - link "Internet Archive logo" [ref=e5] [cursor=pointer]:
+      - /url: https://archive.org
+      - img "Internet Archive logo" [ref=e6]
+    - link "Donate" [ref=e7] [cursor=pointer]:
+      - /url: https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton
+      - text: Donate ♥
+    - group [ref=e9] [cursor=pointer]:
+      - generic "English (en) Change Website Language ▼" [ref=e10]:
+        - text: English (en)
+        - img "Change Website Language" [ref=e11]
+        - text: ▼
+  - banner [ref=e12]:
+    - generic [ref=e13]:
+      - link "Open Library logo" [ref=e14] [cursor=pointer]:
+        - /url: /
+        - img "Open Library logo" [ref=e16]
+      - link:
+        - /url: /books/OL7050249M/Polly_and_Eleanor?show_page_status=1
+        - text: Page Status
+    - list [ref=e17]:
+      - listitem [ref=e18]:
+        - link "My Books" [ref=e20] [cursor=pointer]:
+          - /url: /account/books
+      - listitem [ref=e21]:
+        - group [ref=e23]:
+          - generic "Browse Menu" [ref=e24] [cursor=pointer]:
+            - text: Browse
+            - generic [ref=e25]: Menu
+            - img [ref=e26]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e31]:
+          - generic [ref=e32]: All
+          - combobox "Search by" [ref=e33] [cursor=pointer]:
+            - option "All" [selected]
+            - option "Title"
+            - option "Author"
+            - option "Text"
+            - option "Subject"
+            - option "Lists"
+            - option "Advanced"
+        - search [ref=e34]:
+          - textbox "Search" [ref=e35]
+          - button "Search submit" [ref=e36] [cursor=pointer]
+          - link "Search by barcode" [ref=e38] [cursor=pointer]:
+            - /url: /barcodescanner?returnTo=/isbn/$$$
+      - generic:
+        - list
+    - list [ref=e39]:
+      - listitem [ref=e40]:
+        - link "Log In" [ref=e41] [cursor=pointer]:
+          - /url: /account/login
+      - listitem [ref=e42]:
+        - link "Sign Up" [ref=e43] [cursor=pointer]:
+          - /url: /account/create
+    - group [ref=e45]:
+      - generic "additional options menu" [ref=e46] [cursor=pointer]:
+        - img "additional options menu" [ref=e47]
+  - main [ref=e48]:
+    - main [ref=e49]:
+      - generic [ref=e50]:
+        - text: ·
+        - generic [ref=e53]:
+          - generic [ref=e55]:
+            - 'link "Cover of: Polly and Eleanor by Lillian Elizabeth Roy, Lillian Elizabeth Roy" [ref=e59] [cursor=pointer]':
+              - /url: //covers.openlibrary.org/b/id/5577280-L.jpg
+              - 'img "Cover of: Polly and Eleanor by Lillian Elizabeth Roy, Lillian Elizabeth Roy" [ref=e60]'
+            - generic [ref=e61]:
+              - link "Read" [ref=e62] [cursor=pointer]:
+                - /url: /borrow/ia/pollyeleanor00royliala?ref=ol
+              - group [ref=e63] [cursor=pointer]
+            - textbox "Search Inside" [ref=e66] [cursor=pointer]
+            - generic [ref=e67]:
+              - generic [ref=e70] [cursor=pointer]:
+                - button "Add to List" [disabled] [ref=e73]
+                - link [ref=e74]:
+                  - /url: javascript:;
+              - generic [ref=e78] [cursor=pointer]:
+                - button "1" [ref=e79]
+                - generic [ref=e80]: "1"
+                - button "2" [ref=e81]
+                - generic [ref=e82]: "2"
+                - button "3" [ref=e83]
+                - generic [ref=e84]: "3"
+                - button "4" [ref=e85]
+                - generic [ref=e86]: "4"
+                - button "5" [ref=e87]
+                - generic [ref=e88]: "5"
+            - separator [ref=e89]
+            - generic [ref=e90]:
+              - link "Review" [ref=e92] [cursor=pointer]:
+                - /url: /account/login?redirect=/books/OL7050249M/Polly_and_Eleanor
+                - generic [ref=e93]: Review
+              - link "Notes" [ref=e95] [cursor=pointer]:
+                - /url: /account/login?redirect=/books/OL7050249M/Polly_and_Eleanor
+                - generic [ref=e96]: Notes
+              - link "Share" [ref=e98] [cursor=pointer]:
+                - /url: javascript:;
+                - generic [ref=e99]: Share
+            - text: ·
+            - separator [ref=e100]
+            - generic [ref=e101]:
+              - paragraph [ref=e102]: Download Options
+              - list [ref=e103]:
+                - listitem [ref=e104]:
+                  - link "PDF" [ref=e105] [cursor=pointer]:
+                    - /url: https://archive.org/download/pollyeleanor00royliala/pollyeleanor00royliala.pdf
+                - listitem [ref=e106]:
+                  - link "Plain text" [ref=e107] [cursor=pointer]:
+                    - /url: https://archive.org/download/pollyeleanor00royliala/pollyeleanor00royliala_djvu.txt
+                - listitem [ref=e108]:
+                  - link "ePub" [ref=e109] [cursor=pointer]:
+                    - /url: https://archive.org/download/pollyeleanor00royliala/pollyeleanor00royliala.epub
+                - listitem [ref=e110]:
+                  - link "MOBI" [ref=e111] [cursor=pointer]:
+                    - /url: https://archive.org/download/pollyeleanor00royliala/pollyeleanor00royliala.mobi
+                - listitem [ref=e112]:
+                  - link "DAISY" [ref=e113] [cursor=pointer]:
+                    - /url: /books/OL7050249M/Polly_and_Eleanor/daisy
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - paragraph [ref=e117]: Check nearby libraries
+              - list [ref=e118]:
+                - listitem [ref=e119]:
+                  - link "WorldCat" [ref=e120] [cursor=pointer]:
+                    - /url: https://worldcat.org/oclc/6462619
+            - paragraph [ref=e122]: Buy this book
+        - generic [ref=e123]:
+          - list [ref=e125]:
+            - listitem [ref=e126]:
+              - link "Overview" [ref=e127] [cursor=pointer]:
+                - /url: "#overview"
+            - listitem [ref=e128]:
+              - link "View 2 Editions" [ref=e129] [cursor=pointer]:
+                - /url: "#editions-list"
+            - listitem [ref=e130]:
+              - link "Details" [ref=e131] [cursor=pointer]:
+                - /url: "#details"
+            - listitem [ref=e132]:
+              - link "Reviews" [ref=e133] [cursor=pointer]:
+                - /url: "#reader-observations"
+            - listitem [ref=e134]:
+              - link "Lists" [ref=e135] [cursor=pointer]:
+                - /url: "#lists-section"
+            - listitem [ref=e136]:
+              - link "Related Books" [ref=e137] [cursor=pointer]:
+                - /url: "#related-work-carousel"
+          - generic [ref=e138]:
+            - generic [ref=e139]:
+              - generic [ref=e140]:
+                - text: Last edited by
+                - link "ImportBot" [ref=e141] [cursor=pointer]:
+                  - /url: /people/ImportBot
+              - generic [ref=e142]:
+                - text: May 10, 2025 |
+                - link "History" [ref=e143] [cursor=pointer]:
+                  - /url: /books/OL7050249M/Polly_and_Eleanor?m=history
+            - link "Edit" [ref=e145] [cursor=pointer]:
+              - /url: /books/OL7050249M/Polly_and_Eleanor/edit
+          - generic [ref=e147]:
+            - generic [ref=e148]:
+              - text: An edition of
+              - link "Polly and Eleanor" [ref=e149] [cursor=pointer]:
+                - /url: /works/OL7048685W?edition=pollyeleanor00royliala
+              - text: (1922)
+            - heading "Polly and Eleanor" [level=1] [ref=e150]
+            - heading "by Lillian Elizabeth Roy" [level=2] [ref=e151]:
+              - text: by
+              - link "Lillian Elizabeth Roy" [ref=e152] [cursor=pointer]:
+                - /url: /authors/OL1977675A/Lillian_Elizabeth_Roy
+            - list [ref=e153]:
+              - listitem
+              - listitem [ref=e154]: 2 Want to read·
+              - listitem [ref=e155]: 1 Currently reading
+          - paragraph [ref=e158]:
+            - text: This edition doesn't have a description yet. Can you
+            - link "add one" [ref=e160] [cursor=pointer]:
+              - /url: /books/OL7050249M/Polly_and_Eleanor/edit#edition/description
+            - text: "?"
+          - generic [ref=e162]:
+            - generic [ref=e163]:
+              - generic [ref=e164]: Publish Date
+              - generic [ref=e165]: "1922"
+            - generic [ref=e166]:
+              - generic [ref=e167]: Publisher
+              - link "Grosset & Dunlap" [ref=e169] [cursor=pointer]:
+                - /url: /publishers/Grosset_&_Dunlap
+            - generic [ref=e170]:
+              - generic [ref=e171]: Language
+              - link "English" [ref=e173] [cursor=pointer]:
+                - /url: /languages/eng
+            - generic [ref=e174]:
+              - generic [ref=e175]: Pages
+              - generic [ref=e176]: "305"
+          - paragraph [ref=e177]:
+            - text: "Previews available in:"
+            - link "English" [ref=e178] [cursor=pointer]:
+              - /url: /works/OL7048685W?edition=pollyeleanor00royliala
+          - generic [ref=e180]:
+            - table [ref=e181]:
+              - rowgroup [ref=e182]:
+                - row "Edition Availability" [ref=e183]:
+                  - columnheader "Edition" [ref=e184] [cursor=pointer]:
+                    - link "Edition" [ref=e185]:
+                      - /url: javascript:;
+                      - text: Edition
+                  - columnheader "Availability" [ref=e186] [cursor=pointer]:
+                    - link "Availability" [ref=e187]:
+                      - /url: javascript:;
+                      - text: Availability
+              - rowgroup [ref=e188]:
+                - 'row "Cover of: Polly and Eleanor Polly and Eleanor 1922, Grosset & Dunlap Locate" [ref=e189]':
+                  - 'cell "Cover of: Polly and Eleanor Polly and Eleanor 1922, Grosset & Dunlap" [ref=e190]':
+                    - generic [ref=e191]:
+                      - 'link "Cover of: Polly and Eleanor"':
+                        - /url: /books/OL13444403M/Polly_and_Eleanor
+                        - 'img "Cover of: Polly and Eleanor"'
+                    - generic [ref=e192]:
+                      - link "Polly and Eleanor" [ref=e193] [cursor=pointer]:
+                        - /url: /books/OL13444403M/Polly_and_Eleanor
+                      - generic [ref=e194]: 1922, Grosset & Dunlap
+                  - cell "Locate" [ref=e195]:
+                    - list [ref=e197]:
+                      - listitem [ref=e198]:
+                        - link "Locate" [ref=e200] [cursor=pointer]:
+                          - /url: /books/OL13444403M/-/borrow?action=locate
+                - 'row "Cover of: Polly and Eleanor Polly and Eleanor 1922, Grosset & Dunlap in English Read" [ref=e201]':
+                  - 'cell "Cover of: Polly and Eleanor Polly and Eleanor 1922, Grosset & Dunlap in English" [ref=e202]':
+                    - 'link "Cover of: Polly and Eleanor" [ref=e204] [cursor=pointer]':
+                      - /url: /books/OL7050249M/Polly_and_Eleanor
+                      - 'img "Cover of: Polly and Eleanor" [ref=e205]'
+                    - generic [ref=e206]:
+                      - link "Polly and Eleanor" [ref=e207] [cursor=pointer]:
+                        - /url: /books/OL7050249M/Polly_and_Eleanor
+                      - generic [ref=e208]: 1922, Grosset & Dunlap
+                      - generic [ref=e209]: in English
+                  - cell "Read" [ref=e210]:
+                    - list [ref=e212]:
+                      - listitem [ref=e213]:
+                        - generic [ref=e214]:
+                          - link "Read" [ref=e215] [cursor=pointer]:
+                            - /url: /borrow/ia/pollyeleanor00royliala?ref=ol
+                          - group [ref=e216] [cursor=pointer]
+            - paragraph [ref=e218]:
+              - link "Add another edition?" [ref=e219] [cursor=pointer]:
+                - /url: /books/add?work=/works/OL7048685W
+          - generic [ref=e221]:
+            - heading "Book Details" [level=2] [ref=e222]
+            - separator [ref=e223]
+            - generic [ref=e224]:
+              - heading "Edition Notes" [level=3] [ref=e225]
+              - generic [ref=e226]:
+                - term [ref=e227]: Published in
+                - definition [ref=e228]: New York
+                - term [ref=e229]: Series
+                - definition [ref=e230]: The Polly Brewster series
+            - generic [ref=e231]:
+              - heading "The Physical Object" [level=3] [ref=e232]
+              - generic [ref=e233]:
+                - term [ref=e234]: Pagination
+                - definition [ref=e235]: "305 p. :"
+                - term [ref=e236]: Number of pages
+                - definition [ref=e237]: "305"
+            - generic [ref=e238]:
+              - heading "Edition Identifiers" [level=3] [ref=e239]
+              - generic [ref=e240]:
+                - term [ref=e241]: Open Library
+                - definition [ref=e242]: OL7050249M
+                - term [ref=e243]: Internet Archive
+                - definition [ref=e244]:
+                  - link "pollyeleanor00royliala" [ref=e245] [cursor=pointer]:
+                    - /url: https://archive.org/details/pollyeleanor00royliala
+                - term [ref=e246]: OCLC/WorldCat
+                - definition [ref=e247]:
+                  - link "6462619" [ref=e248] [cursor=pointer]:
+                    - /url: https://www.worldcat.org/oclc/6462619?tab=details
+              - heading "Work Identifiers" [level=3] [ref=e249]
+              - generic [ref=e250]:
+                - term [ref=e251]: Work ID
+                - definition [ref=e252]: OL7048685W
+            - generic [ref=e253]:
+              - heading "Source records" [level=3] [ref=e254]
+              - list [ref=e255]:
+                - listitem [ref=e256]:
+                  - link "Internet Archive" [ref=e257] [cursor=pointer]:
+                    - /url: //archive.org/details/pollyeleanor00royliala
+                  - link "item record" [ref=e258] [cursor=pointer]:
+                    - /url: /show-records/ia:pollyeleanor00royliala
+          - generic [ref=e260]:
+            - heading "Community Reviews (0)" [level=2] [ref=e262]
+            - generic [ref=e263]: No community reviews have been submitted for this work.
+            - link "+ Log in to add your community review" [ref=e265] [cursor=pointer]:
+              - /url: /account/login?redirect=/books/OL7050249M#reader-observations
+          - heading "Lists" [level=2] [ref=e269]
+      - generic [ref=e271]:
+        - text: "Download catalog record:"
+        - link "RDF" [ref=e272] [cursor=pointer]:
+          - /url: /books/OL7050249M.rdf
+        - text: /
+        - link "JSON" [ref=e273] [cursor=pointer]:
+          - /url: /books/OL7050249M.json
+        - text: /
+        - link "OPDS" [ref=e274] [cursor=pointer]:
+          - /url: /books/OL7050249M.opds
+        - text: "|"
+        - link "Wikipedia citation" [ref=e275] [cursor=pointer]:
+          - /url: javascript:;
+  - contentinfo [ref=e277]:
+    - generic [ref=e278]:
+      - generic [ref=e279]:
+        - generic [ref=e280]:
+          - heading "Open Library" [level=2] [ref=e281]
+          - list [ref=e282]:
+            - listitem [ref=e283]:
+              - link "Vision" [ref=e284] [cursor=pointer]:
+                - /url: /about/vision
+            - listitem [ref=e285]:
+              - link "Volunteer" [ref=e286] [cursor=pointer]:
+                - /url: /volunteer
+            - listitem [ref=e287]:
+              - link "Partner With Us" [ref=e288] [cursor=pointer]:
+                - /url: /partner-with-us
+            - listitem [ref=e289]:
+              - link "Careers" [ref=e290] [cursor=pointer]:
+                - /url: https://archive.org/about/jobs.php
+            - listitem [ref=e291]:
+              - link "Blog" [ref=e292] [cursor=pointer]:
+                - /url: https://blog.openlibrary.org/
+            - listitem [ref=e293]:
+              - link "Terms of Service" [ref=e294] [cursor=pointer]:
+                - /url: https://archive.org/about/terms.php
+            - listitem [ref=e295]:
+              - link "Donate" [ref=e296] [cursor=pointer]:
+                - /url: https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton
+        - generic [ref=e297]:
+          - heading "Discover" [level=2] [ref=e298]
+          - list [ref=e299]:
+            - listitem [ref=e300]:
+              - link "Home" [ref=e301] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e302]:
+              - link "Books" [ref=e303] [cursor=pointer]:
+                - /url: /search
+            - listitem [ref=e304]:
+              - link "Authors" [ref=e305] [cursor=pointer]:
+                - /url: /search/authors
+            - listitem [ref=e306]:
+              - link "Subjects" [ref=e307] [cursor=pointer]:
+                - /url: /subjects
+            - listitem [ref=e308]:
+              - link "Collections" [ref=e309] [cursor=pointer]:
+                - /url: /collections
+            - listitem [ref=e310]:
+              - link "Advanced Search" [ref=e311] [cursor=pointer]:
+                - /url: /advancedsearch
+            - listitem [ref=e312]:
+              - link "Return to Top" [ref=e313] [cursor=pointer]:
+                - /url: "#top"
+        - generic [ref=e314]:
+          - heading "Develop" [level=2] [ref=e315]
+          - list [ref=e316]:
+            - listitem [ref=e317]:
+              - link "Developer Center" [ref=e318] [cursor=pointer]:
+                - /url: /developers
+            - listitem [ref=e319]:
+              - link "API Documentation" [ref=e320] [cursor=pointer]:
+                - /url: /developers/api
+            - listitem [ref=e321]:
+              - link "Bulk Data Dumps" [ref=e322] [cursor=pointer]:
+                - /url: /developers/dumps
+            - listitem [ref=e323]:
+              - link "Writing Bots" [ref=e324] [cursor=pointer]:
+                - /url: https://docs.openlibrary.org/developers/backend/writing-bots.html
+        - generic [ref=e325]:
+          - heading "Help" [level=2] [ref=e326]
+          - list [ref=e327]:
+            - listitem [ref=e328]:
+              - link "Help Center" [ref=e329] [cursor=pointer]:
+                - /url: /help
+            - listitem [ref=e330]:
+              - link "Contact Us" [ref=e331] [cursor=pointer]:
+                - /url: mailto:openlibrary@archive.org?subject=Support Case
+            - listitem [ref=e332]:
+              - link "Suggesting Edits" [ref=e333] [cursor=pointer]:
+                - /url: /help/faq/editing
+            - listitem [ref=e334]:
+              - link "Add a Book" [ref=e335] [cursor=pointer]:
+                - /url: /books/add
+            - listitem [ref=e336]:
+              - link "Release Notes" [ref=e337] [cursor=pointer]:
+                - /url: https://github.com/internetarchive/openlibrary/releases
+          - complementary [ref=e338]:
+            - link "Open Library on Bluesky" [ref=e339] [cursor=pointer]:
+              - /url: https://bsky.app/profile/openlibrary.org
+              - img "Open Library on Bluesky" [ref=e340]
+            - link "Open Library on Twitter" [ref=e341] [cursor=pointer]:
+              - /url: https://twitter.com/OpenLibrary
+              - img "Open Library on Twitter" [ref=e342]
+            - link "Open Library on GitHub" [ref=e343] [cursor=pointer]:
+              - /url: https://github.com/internetarchive/openlibrary
+              - img "Open Library on GitHub" [ref=e344]
+        - generic [ref=e345]:
+          - heading "Change Website Language" [level=2] [ref=e346]
+          - list [ref=e347]:
+            - listitem [ref=e348]:
+              - link "العربية (ar)" [ref=e349] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e350]:
+              - link "Čeština (cs)" [ref=e351] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e352]:
+              - link "Deutsch (de)" [ref=e353] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e354]:
+              - link "English (en)" [ref=e355] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e356]:
+              - link "Español (es)" [ref=e357] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e358]:
+              - link "Français (fr)" [ref=e359] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e360]:
+              - link "हिंदी (hi)" [ref=e361] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e362]:
+              - link "Hrvatski (hr)" [ref=e363] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e364]:
+              - link "Italiano (it)" [ref=e365] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e366]:
+              - link "Português (pt)" [ref=e367] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e368]:
+              - link "Română (ro)" [ref=e369] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e370]:
+              - link "Sardu (sc)" [ref=e371] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e372]:
+              - link "తెలుగు (te)" [ref=e373] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e374]:
+              - link "Українська (uk)" [ref=e375] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e376]:
+              - link "中文 (zh)" [ref=e377] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e378]:
+              - link "Filipino (tl)" [ref=e379] [cursor=pointer]:
+                - /url: "#"
+      - separator [ref=e380]
+      - generic [ref=e381]:
+        - img "Open Library logo"
+        - generic [ref=e383]:
+          - text: Open Library is an initiative of the
+          - link "Internet Archive" [ref=e384] [cursor=pointer]:
+            - /url: //archive.org/
+          - text: ", a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form. Other"
+          - link "projects" [ref=e385] [cursor=pointer]:
+            - /url: //archive.org/projects/
+          - text: include the
+          - link "Wayback Machine" [ref=e386] [cursor=pointer]:
+            - /url: //archive.org/web/
+          - text: ","
+          - link "archive.org" [ref=e387] [cursor=pointer]:
+            - /url: //archive.org/
+          - text: and
+          - link "archive-it.org" [ref=e388] [cursor=pointer]:
+            - /url: //archive-it.org
+        - generic [ref=e390]:
+          - text: version
+          - link "dde46f6" [ref=e391] [cursor=pointer]:
+            - /url: https://github.com/internetarchive/openlibrary/commit/dde46f6
+```

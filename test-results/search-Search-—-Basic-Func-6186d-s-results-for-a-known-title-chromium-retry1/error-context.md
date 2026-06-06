@@ -1,0 +1,257 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: search.spec.js >> Search — Basic Functionality >> title-mode search returns results for a known title
+- Location: tests/search.spec.js:63:3
+
+# Error details
+
+```
+Error: expect(received).toBeGreaterThan(expected)
+
+Expected: > 0
+Received:   0
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - link "Internet Archive logo" [ref=e5] [cursor=pointer]:
+      - /url: https://archive.org
+      - img "Internet Archive logo" [ref=e6]
+    - link "Donate" [ref=e7] [cursor=pointer]:
+      - /url: https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton
+      - text: Donate ♥
+    - group [ref=e9] [cursor=pointer]:
+      - generic "English (en) Change Website Language ▼" [ref=e10]:
+        - text: English (en)
+        - img "Change Website Language" [ref=e11]
+        - text: ▼
+  - banner [ref=e12]:
+    - generic [ref=e13]:
+      - link "Open Library logo" [ref=e14] [cursor=pointer]:
+        - /url: /
+        - img "Open Library logo" [ref=e16]
+      - link:
+        - /url: /verify_human?show_page_status=1
+        - text: Page Status
+    - list [ref=e17]:
+      - listitem [ref=e18]:
+        - link "My Books" [ref=e20] [cursor=pointer]:
+          - /url: /account/books
+      - listitem [ref=e21]:
+        - group [ref=e23]:
+          - generic "Browse Menu" [ref=e24] [cursor=pointer]:
+            - text: Browse
+            - generic [ref=e25]: Menu
+            - img [ref=e26]
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - generic [ref=e31]:
+          - generic [ref=e32]: All
+          - combobox "Search by" [ref=e33] [cursor=pointer]:
+            - option "All" [selected]
+            - option "Title"
+            - option "Author"
+            - option "Text"
+            - option "Subject"
+            - option "Lists"
+            - option "Advanced"
+        - search [ref=e34]:
+          - textbox "Search" [ref=e35]
+          - button "Search submit" [ref=e36] [cursor=pointer]
+          - link "Search by barcode" [ref=e38] [cursor=pointer]:
+            - /url: /barcodescanner?returnTo=/isbn/$$$
+      - generic:
+        - list
+    - list [ref=e39]:
+      - listitem [ref=e40]:
+        - link "Log In" [ref=e41] [cursor=pointer]:
+          - /url: /account/login
+      - listitem [ref=e42]:
+        - link "Sign Up" [ref=e43] [cursor=pointer]:
+          - /url: /account/create
+    - group [ref=e45]:
+      - generic "additional options menu" [ref=e46] [cursor=pointer]:
+        - img "additional options menu" [ref=e47]
+  - main [ref=e48]:
+    - heading "Human Verification" [level=1] [ref=e50]
+    - generic [ref=e52]:
+      - paragraph [ref=e53]: Please verify you are human to continue.
+      - button "Verify you are human" [ref=e54] [cursor=pointer]
+  - contentinfo [ref=e56]:
+    - generic [ref=e57]:
+      - generic [ref=e58]:
+        - generic [ref=e59]:
+          - heading "Open Library" [level=2] [ref=e60]
+          - list [ref=e61]:
+            - listitem [ref=e62]:
+              - link "Vision" [ref=e63] [cursor=pointer]:
+                - /url: /about/vision
+            - listitem [ref=e64]:
+              - link "Volunteer" [ref=e65] [cursor=pointer]:
+                - /url: /volunteer
+            - listitem [ref=e66]:
+              - link "Partner With Us" [ref=e67] [cursor=pointer]:
+                - /url: /partner-with-us
+            - listitem [ref=e68]:
+              - link "Careers" [ref=e69] [cursor=pointer]:
+                - /url: https://archive.org/about/jobs.php
+            - listitem [ref=e70]:
+              - link "Blog" [ref=e71] [cursor=pointer]:
+                - /url: https://blog.openlibrary.org/
+            - listitem [ref=e72]:
+              - link "Terms of Service" [ref=e73] [cursor=pointer]:
+                - /url: https://archive.org/about/terms.php
+            - listitem [ref=e74]:
+              - link "Donate" [ref=e75] [cursor=pointer]:
+                - /url: https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton
+        - generic [ref=e76]:
+          - heading "Discover" [level=2] [ref=e77]
+          - list [ref=e78]:
+            - listitem [ref=e79]:
+              - link "Home" [ref=e80] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e81]:
+              - link "Books" [ref=e82] [cursor=pointer]:
+                - /url: /search
+            - listitem [ref=e83]:
+              - link "Authors" [ref=e84] [cursor=pointer]:
+                - /url: /search/authors
+            - listitem [ref=e85]:
+              - link "Subjects" [ref=e86] [cursor=pointer]:
+                - /url: /subjects
+            - listitem [ref=e87]:
+              - link "Collections" [ref=e88] [cursor=pointer]:
+                - /url: /collections
+            - listitem [ref=e89]:
+              - link "Advanced Search" [ref=e90] [cursor=pointer]:
+                - /url: /advancedsearch
+            - listitem [ref=e91]:
+              - link "Return to Top" [ref=e92] [cursor=pointer]:
+                - /url: "#top"
+        - generic [ref=e93]:
+          - heading "Develop" [level=2] [ref=e94]
+          - list [ref=e95]:
+            - listitem [ref=e96]:
+              - link "Developer Center" [ref=e97] [cursor=pointer]:
+                - /url: /developers
+            - listitem [ref=e98]:
+              - link "API Documentation" [ref=e99] [cursor=pointer]:
+                - /url: /developers/api
+            - listitem [ref=e100]:
+              - link "Bulk Data Dumps" [ref=e101] [cursor=pointer]:
+                - /url: /developers/dumps
+            - listitem [ref=e102]:
+              - link "Writing Bots" [ref=e103] [cursor=pointer]:
+                - /url: https://docs.openlibrary.org/developers/backend/writing-bots.html
+        - generic [ref=e104]:
+          - heading "Help" [level=2] [ref=e105]
+          - list [ref=e106]:
+            - listitem [ref=e107]:
+              - link "Help Center" [ref=e108] [cursor=pointer]:
+                - /url: /help
+            - listitem [ref=e109]:
+              - link "Contact Us" [ref=e110] [cursor=pointer]:
+                - /url: mailto:openlibrary@archive.org?subject=Support Case
+            - listitem [ref=e111]:
+              - link "Suggesting Edits" [ref=e112] [cursor=pointer]:
+                - /url: /help/faq/editing
+            - listitem [ref=e113]:
+              - link "Add a Book" [ref=e114] [cursor=pointer]:
+                - /url: /books/add
+            - listitem [ref=e115]:
+              - link "Release Notes" [ref=e116] [cursor=pointer]:
+                - /url: https://github.com/internetarchive/openlibrary/releases
+          - complementary [ref=e117]:
+            - link "Open Library on Bluesky" [ref=e118] [cursor=pointer]:
+              - /url: https://bsky.app/profile/openlibrary.org
+              - img "Open Library on Bluesky" [ref=e119]
+            - link "Open Library on Twitter" [ref=e120] [cursor=pointer]:
+              - /url: https://twitter.com/OpenLibrary
+              - img "Open Library on Twitter" [ref=e121]
+            - link "Open Library on GitHub" [ref=e122] [cursor=pointer]:
+              - /url: https://github.com/internetarchive/openlibrary
+              - img "Open Library on GitHub" [ref=e123]
+        - generic [ref=e124]:
+          - heading "Change Website Language" [level=2] [ref=e125]
+          - list [ref=e126]:
+            - listitem [ref=e127]:
+              - link "العربية (ar)" [ref=e128] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e129]:
+              - link "Čeština (cs)" [ref=e130] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e131]:
+              - link "Deutsch (de)" [ref=e132] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e133]:
+              - link "English (en)" [ref=e134] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e135]:
+              - link "Español (es)" [ref=e136] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e137]:
+              - link "Français (fr)" [ref=e138] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e139]:
+              - link "हिंदी (hi)" [ref=e140] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e141]:
+              - link "Hrvatski (hr)" [ref=e142] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e143]:
+              - link "Italiano (it)" [ref=e144] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e145]:
+              - link "Português (pt)" [ref=e146] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e147]:
+              - link "Română (ro)" [ref=e148] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e149]:
+              - link "Sardu (sc)" [ref=e150] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e151]:
+              - link "తెలుగు (te)" [ref=e152] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e153]:
+              - link "Українська (uk)" [ref=e154] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e155]:
+              - link "中文 (zh)" [ref=e156] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e157]:
+              - link "Filipino (tl)" [ref=e158] [cursor=pointer]:
+                - /url: "#"
+      - separator [ref=e159]
+      - generic [ref=e160]:
+        - img "Open Library logo" [ref=e161]
+        - generic [ref=e163]:
+          - text: Open Library is an initiative of the
+          - link "Internet Archive" [ref=e164] [cursor=pointer]:
+            - /url: //archive.org/
+          - text: ", a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form. Other"
+          - link "projects" [ref=e165] [cursor=pointer]:
+            - /url: //archive.org/projects/
+          - text: include the
+          - link "Wayback Machine" [ref=e166] [cursor=pointer]:
+            - /url: //archive.org/web/
+          - text: ","
+          - link "archive.org" [ref=e167] [cursor=pointer]:
+            - /url: //archive.org/
+          - text: and
+          - link "archive-it.org" [ref=e168] [cursor=pointer]:
+            - /url: //archive-it.org
+        - generic [ref=e170]:
+          - text: version
+          - link "dde46f6" [ref=e171] [cursor=pointer]:
+            - /url: https://github.com/internetarchive/openlibrary/commit/dde46f6
+```

@@ -1,0 +1,233 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: search.spec.js >> Search — Basic Functionality >> searching a known author name returns relevant results
+- Location: tests/search.spec.js:44:3
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: locator('.searchResultItem, li.searchResult').first()
+Expected: visible
+Timeout: 15000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 15000ms
+  - waiting for locator('.searchResultItem, li.searchResult').first()
+
+```
+
+```yaml
+- link "Internet Archive logo":
+  - /url: https://archive.org
+  - img "Internet Archive logo"
+- link "Donate":
+  - /url: https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton
+- group:
+  - text: English (en)
+  - img "Change Website Language"
+  - text: ▼
+- banner:
+  - link "Open Library logo":
+    - /url: /
+    - img "Open Library logo"
+  - list:
+    - listitem:
+      - link "My Books":
+        - /url: /account/books
+    - listitem:
+      - group: Browse Menu
+  - combobox "Search by":
+    - option "All" [selected]
+    - option "Title"
+    - option "Author"
+    - option "Text"
+    - option "Subject"
+    - option "Lists"
+    - option "Advanced"
+  - search:
+    - textbox "Search"
+    - button "Search submit"
+    - link "Search by barcode":
+      - /url: /barcodescanner?returnTo=/isbn/$$$
+  - list
+  - list:
+    - listitem:
+      - link "Log In":
+        - /url: /account/login
+    - listitem:
+      - link "Sign Up":
+        - /url: /account/create
+  - group:
+    - img "additional options menu"
+- main:
+  - heading "Human Verification" [level=1]
+  - paragraph: Please verify you are human to continue.
+  - button "Verify you are human"
+- contentinfo:
+  - heading "Open Library" [level=2]
+  - list:
+    - listitem:
+      - link "Vision":
+        - /url: /about/vision
+    - listitem:
+      - link "Volunteer":
+        - /url: /volunteer
+    - listitem:
+      - link "Partner With Us":
+        - /url: /partner-with-us
+    - listitem:
+      - link "Careers":
+        - /url: https://archive.org/about/jobs.php
+    - listitem:
+      - link "Blog":
+        - /url: https://blog.openlibrary.org/
+    - listitem:
+      - link "Terms of Service":
+        - /url: https://archive.org/about/terms.php
+    - listitem:
+      - link "Donate":
+        - /url: https://archive.org/donate/?platform=ol&origin=olwww-TopNavDonateButton
+  - heading "Discover" [level=2]
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+    - listitem:
+      - link "Books":
+        - /url: /search
+    - listitem:
+      - link "Authors":
+        - /url: /search/authors
+    - listitem:
+      - link "Subjects":
+        - /url: /subjects
+    - listitem:
+      - link "Collections":
+        - /url: /collections
+    - listitem:
+      - link "Advanced Search":
+        - /url: /advancedsearch
+    - listitem:
+      - link "Return to Top":
+        - /url: "#top"
+  - heading "Develop" [level=2]
+  - list:
+    - listitem:
+      - link "Developer Center":
+        - /url: /developers
+    - listitem:
+      - link "API Documentation":
+        - /url: /developers/api
+    - listitem:
+      - link "Bulk Data Dumps":
+        - /url: /developers/dumps
+    - listitem:
+      - link "Writing Bots":
+        - /url: https://docs.openlibrary.org/developers/backend/writing-bots.html
+  - heading "Help" [level=2]
+  - list:
+    - listitem:
+      - link "Help Center":
+        - /url: /help
+    - listitem:
+      - link "Contact Us":
+        - /url: mailto:openlibrary@archive.org?subject=Support Case
+    - listitem:
+      - link "Suggesting Edits":
+        - /url: /help/faq/editing
+    - listitem:
+      - link "Add a Book":
+        - /url: /books/add
+    - listitem:
+      - link "Release Notes":
+        - /url: https://github.com/internetarchive/openlibrary/releases
+  - complementary:
+    - link "Open Library on Bluesky":
+      - /url: https://bsky.app/profile/openlibrary.org
+      - img "Open Library on Bluesky"
+    - link "Open Library on Twitter":
+      - /url: https://twitter.com/OpenLibrary
+      - img "Open Library on Twitter"
+    - link "Open Library on GitHub":
+      - /url: https://github.com/internetarchive/openlibrary
+      - img "Open Library on GitHub"
+  - heading "Change Website Language" [level=2]
+  - list:
+    - listitem:
+      - link "العربية (ar)":
+        - /url: "#"
+    - listitem:
+      - link "Čeština (cs)":
+        - /url: "#"
+    - listitem:
+      - link "Deutsch (de)":
+        - /url: "#"
+    - listitem:
+      - link "English (en)":
+        - /url: "#"
+    - listitem:
+      - link "Español (es)":
+        - /url: "#"
+    - listitem:
+      - link "Français (fr)":
+        - /url: "#"
+    - listitem:
+      - link "हिंदी (hi)":
+        - /url: "#"
+    - listitem:
+      - link "Hrvatski (hr)":
+        - /url: "#"
+    - listitem:
+      - link "Italiano (it)":
+        - /url: "#"
+    - listitem:
+      - link "Português (pt)":
+        - /url: "#"
+    - listitem:
+      - link "Română (ro)":
+        - /url: "#"
+    - listitem:
+      - link "Sardu (sc)":
+        - /url: "#"
+    - listitem:
+      - link "తెలుగు (te)":
+        - /url: "#"
+    - listitem:
+      - link "Українська (uk)":
+        - /url: "#"
+    - listitem:
+      - link "中文 (zh)":
+        - /url: "#"
+    - listitem:
+      - link "Filipino (tl)":
+        - /url: "#"
+  - separator
+  - img "Open Library logo"
+  - text: Open Library is an initiative of the
+  - link "Internet Archive":
+    - /url: //archive.org/
+  - text: ", a 501(c)(3) non-profit, building a digital library of Internet sites and other cultural artifacts in digital form. Other"
+  - link "projects":
+    - /url: //archive.org/projects/
+  - text: include the
+  - link "Wayback Machine":
+    - /url: //archive.org/web/
+  - text: ","
+  - link "archive.org":
+    - /url: //archive.org/
+  - text: and
+  - link "archive-it.org":
+    - /url: //archive-it.org
+  - text: version
+  - link "dde46f6":
+    - /url: https://github.com/internetarchive/openlibrary/commit/dde46f6
+```

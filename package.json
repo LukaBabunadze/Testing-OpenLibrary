@@ -1,0 +1,16 @@
+{
+  "name": "openlibrary-playwright-tests",
+  "version": "1.0.0",
+  "description": "Playwright test suite for openlibrary.org",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0"
+  }
+}
